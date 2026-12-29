@@ -9,7 +9,7 @@ código. Ainda não publicadas: aguardam a auditoria de licenças/segredos (ver 
 
 | Arquivo | Arquitetura | Tamanho | SHA-256 |
 |---|---|---|---|
-| `facedux-1.0-desktop-amd64.iso` | amd64 (facedux, predecessor) | 2,0 GB | `98b9c5b8b50ba1b39e2b2937a48358021ff64e9244796501666b95fb030db4c5` |
+| `facedux-1.0-desktop-amd64.iso` | amd64 (facedux, predecessor; sem download público) | 2,0 GB | `98b9c5b8b50ba1b39e2b2937a48358021ff64e9244796501666b95fb030db4c5` |
 | `labpamOS-1.0-desktop-amd64-002.iso` | amd64 (PC) | 5,8 GB | `4b2d901df28d2794c114f178f3d6cc7b50f1664ec956b3599449e489436eec98` |
 | `labpamOS-beta-1.3-armhf-003.gz` | armhf (TV Box, versão anterior) | 3,0 GB comprimido / ~7,7 GB descomprimido | `2b1a6fa3ab158fc223ee3260ac7feddbef246a94fa230ad70f3381c295dfe79d` |
 | `lambpamOS-beta-armhf-004.gz` | armhf (TV Box, versão atual) | 3,0 GB comprimido / ~7,6 GB descomprimido | `5a6263392c4d857bca611b86d968112a814618156cce7a1eec73a7edc765e63a` |

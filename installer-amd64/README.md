@@ -12,5 +12,8 @@
 
 ## Publicação
 
-As duas imagens ainda não foram publicadas: elas incluem o Google Chrome, que
-é proprietário. Veja as [licenças](../THIRD-PARTY-LICENSES.md).
+- **labpamOS:** será publicado depois da troca do Google Chrome, que é
+  proprietário, pelo Chromium.
+- **facedux:** mantido só como documentação histórica, sem download.
+
+Veja as [licenças](../THIRD-PARTY-LICENSES.md).

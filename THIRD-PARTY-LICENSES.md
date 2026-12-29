@@ -47,8 +47,8 @@ padronizado; consulte o arquivo `copyright` de cada um.
 
 | Imagem | Item | Situação |
 |---|---|---|
-| PC e facedux | **Google Chrome** | Programa proprietário. **Impede a publicação** até ser removido ou a redistribuição ser autorizada |
-| facedux | Nome e logotipos do Ubuntu | Marca da Canonical; conferir as regras para versões modificadas |
+| PC e facedux | **Google Chrome** | Programa proprietário; os [termos do Google](https://policies.google.com/terms) não permitem distribuir cópias. **Impede a publicação** até ser removido |
+| facedux | Nome e logotipos do Ubuntu | A [política da Canonical](https://canonical.com/legal/intellectual-property-policy) restringe a redistribuição de versões modificadas. A imagem não será publicada |
 | PC | Firmwares e `intel-microcode` | Seção `non-free-firmware` do Debian; conferir os termos |
 | TV Box | `iozone3` | Seção `non-free` do Debian; conferir os termos ou remover |
 | TV Box e Raspberry Pi | Etoys | Seção `non-free` do Debian; o arquivo de licença declara Apache-2.0, Expat e GPL-3+ |

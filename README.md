@@ -36,7 +36,8 @@ listas completas estão em [`docs/pacotes/`](docs/pacotes/).
 O labpamOS é a continuação do **facedux** (2018), feito para PC com base no
 Ubuntu 16.04 e a interface XFCE. Ele é preservado aqui pelo valor histórico; a
 base não recebe mais atualizações comuns, por isso não é indicado para uso
-novo. A imagem também está em revisão para publicação.
+novo. A imagem não é oferecida para download: este repositório mantém só a
+documentação, a lista de pacotes e o código de verificação.
 
 ## Baixar e instalar
 

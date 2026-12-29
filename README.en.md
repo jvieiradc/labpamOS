@@ -36,7 +36,8 @@ full lists are in [`docs/pacotes/`](docs/pacotes/).
 labpamOS continues **facedux** (2018), built for PCs on Ubuntu 16.04 with the
 XFCE desktop. It is preserved here for its historical value; its base no longer
 receives regular updates, so it is not recommended for new installations. The
-image is also under review for release.
+image is not offered for download: this repository keeps only its
+documentation, package list and checksum.
 
 ## Download and install
 
