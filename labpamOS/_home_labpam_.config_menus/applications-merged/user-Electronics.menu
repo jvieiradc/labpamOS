@@ -1,0 +1,23 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>Electronics</Name>
+    <Directory>Electronics.directory</Directory>
+    <Include>
+        <Filename>org.fritzing.Fritzing.desktop</Filename>
+        <Filename>pcb.desktop</Filename>
+        <Filename>org.kicad.bitmap2component.desktop</Filename>
+        <Filename>org.kicad.kicad.desktop</Filename>
+        <Filename>org.kicad.pcbcalculator.desktop</Filename>
+        <Filename>org.kicad.eeschema.desktop</Filename>
+        <Filename>org.kicad.pcbnew.desktop</Filename>
+        <Filename>qelectrotech.desktop</Filename>
+        <Filename>org.gnome.Dia.desktop</Filename>
+        <Filename>scribus.desktop</Filename>
+        <Filename>org.kicad.gerbview.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>

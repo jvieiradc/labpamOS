@@ -1,0 +1,21 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-development</Name>
+    <Directory>xfce-development.directory</Directory>
+    <Include>
+        <Filename>org.kde.kturtle.desktop</Filename>
+        <Filename>scratch.desktop</Filename>
+        <Filename>jupyter-notebook.desktop</Filename>
+        <Filename>net.minetest.minetest.desktop</Filename>
+        <Filename>arduino.desktop</Filename>
+        <Filename>org.fritzing.Fritzing.desktop</Filename>
+        <Filename>pcb.desktop</Filename>
+        <Filename>org.kicad.bitmap2component.desktop</Filename>
+        <Filename>menulibre-novo-lançador.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>

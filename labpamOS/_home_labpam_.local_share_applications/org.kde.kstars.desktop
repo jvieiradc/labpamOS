@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Exec=kstars %U
+Icon=kstars
+StartupWMClass=kstars
+X-DocPath=kstars/index.html
+Comment=Desktop Planetarium
+Comment[pt]=Planetário
+Comment[pt_BR]=Planetário no ambiente de trabalho
+Terminal=false
+Name=KStars
+Name[pt]=KStars
+Name[pt_BR]=KStars
+GenericName=Desktop Planetarium
+GenericName[pt]=Planetário
+GenericName[pt_BR]=Planetário no ambiente de trabalho
+X-DBUS-StartupType=Multi
+MimeType=image/fits;
+Categories=Astronomy;KDE;Qt;menulibre-ensino-de-ciências-naturais;
+X-DBUS-ServiceName=org.kde.kstars

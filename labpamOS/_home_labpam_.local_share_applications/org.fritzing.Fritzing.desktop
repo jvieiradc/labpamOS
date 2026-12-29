@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Fritzing
+GenericName=Electronic Design Automation software
+Comment=Create circuits and lay out printed circuit boards
+Exec=fritzing %F
+Icon=fritzing
+Terminal=false
+Type=Application
+Categories=Electronics;IDE;
+Keywords=EDA;PCB;prototype;circuit;schematic;
+StartupNotify=true
+MimeType=application/x-fritzing-fz;application/x-fritzing-fzz;application/x-fritzing-fzp;application/x-fritzing-fzpz;application/x-fritzing-fzb;application/x-fritzing-fzbz;application/x-fritzing-fzm;

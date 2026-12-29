@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Exec=kbruch -qwindowtitle %c -qwindowicon kbruch
+Icon=kbruch
+X-DocPath=kbruch/index.html
+GenericName=Exercise Fractions
+GenericName[pt]=Exercícios com Fracções
+GenericName[pt_BR]=Exercícios com frações
+Comment=Practice exercises with fractions
+Comment[pt]=Faça exercícios com fracções
+Comment[pt_BR]=Exercícios práticos com frações
+Terminal=false
+Name=KBruch
+Name[pt]=KBruch
+Name[pt_BR]=KBruch
+Categories=KDE;Math;Qt;menulibre-ensino-de-matemática;
+X-DBUS-ServiceName=org.kde.kbruch

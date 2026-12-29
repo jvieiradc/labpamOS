@@ -1,0 +1,11 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=1.0
+Type=Application
+Exec=squeak
+Icon=/usr/share/pixmaps/squeak.png
+Terminal=false
+Name=Squeak
+Comment=Programming system and content development tool
+Categories=Application;menulibre-ensino-de-programação;
+MimeType=application/x-image;application/squeak-image;application/squeak-project

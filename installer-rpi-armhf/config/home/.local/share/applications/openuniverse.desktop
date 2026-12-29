@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=OpenUniverse Space Simulator
+GenericName=Space Simulator
+Comment=Explore the solar system in this accurate simulation
+TryExec=openuniverse
+Exec=openuniverse %F
+Icon=openuniverse.xpm
+Categories=Application;Astronomy;Science;menulibre-ensino-de-ciências;

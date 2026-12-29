@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Som pela HDMI
+Exec=/usr/local/bin/labpam-som-hdmi
+NoDisplay=true
+OnlyShowIn=XFCE;

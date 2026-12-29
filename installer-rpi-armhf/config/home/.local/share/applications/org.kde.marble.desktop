@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+TryExec=marble
+Exec=marble %F
+Name=KDE Marble
+Name[pt]=Marble do KDE
+Name[pt_BR]=KDE Marble
+GenericName=Virtual Globe
+GenericName[pt]=Globo Virtual
+GenericName[pt_BR]=Globo Virtual
+Comment=Navigation and Maps
+Comment[pt]=Navegação e Mapas
+Comment[pt_BR]=Navegação e mapas
+Icon=marble
+Terminal=false
+Categories=Geography;Geoscience;KDE;Maps;Qt;Science;menulibre-ensino-de-ciências;
+X-DocPath=marble/index.html

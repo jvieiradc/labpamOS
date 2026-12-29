@@ -1,0 +1,23 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Keywords=PCB;Circuit;Layout;Design;Editor;Footprint;
+Icon=pcbnew
+Type=Application
+Categories=Electronics;
+Exec=pcbnew %f
+StartupWMClass=pcbnew
+MimeType=application/x-kicad-pcb;
+Name[en]=KiCad PCB Editor (Standalone)
+Name[pt]=Editor de PCI do KiCad (autônomo)
+Name[pt_br]=Editor de PCI do KiCad (autônomo)
+Name=KiCad PCB Editor (Standalone)
+GenericName[en]=PCB layout editor
+GenericName[pt]=Editor de layout da PCI
+GenericName[pt_br]=Editor de layout da PCI
+GenericName=PCB layout editor
+Comment[en]=Standalone circuit board editor for KiCad boards
+Comment[pt]=Editor de placa de circuito independente para placas KiCad
+Comment[pt_br]=Editor de placa de circuito independente para placas KiCad
+Comment=Standalone circuit board editor for KiCad boards
+X-AppStream-Ignore=true

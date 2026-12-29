@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=Jmol
+Comment=Molecular Viewer
+Exec=jmol %f
+Icon=jmol-icon
+Terminal=false
+Type=Application
+Categories=Chemistry;Java;Physics;menulibre-ensino-de-ciências-naturais;
+StartupNotify=true
+MimeType=chemical/x-cif;chemical/x-cml;chemical/x-gamess-output;chemical/x-gaussian-log;chemical/x-mopac-out;chemical/x-pdb;chemical/x-xyz;chemical/x-gaussian-cube;chemical/x-qchem-output;
+Keywords=chemistry;structures;

@@ -1,0 +1,25 @@
+labpamOS para Raspberry Pi 3 e 4
+================================
+
+Sistema operacional para laboratórios de informática educativa.
+
+INSTALAR
+1. Use um cartão microSD de 16 GB ou mais. Tudo nele será apagado.
+2. Abra o Raspberry Pi Imager, escolha "Usar imagem personalizada" e
+   selecione o arquivo .img.xz, sem descompactar.
+3. Grave sem aplicar personalizações.
+4. Ligue o monitor antes da energia. No primeiro início, o sistema ajusta o
+   cartão e reinicia sozinho.
+
+ACESSO
+Usuário: labpam    Senha: labpam
+Troque a senha no primeiro uso: abra o terminal e digite passwd
+
+CONFERIR O DOWNLOAD
+Compare o SHA256 do arquivo com o que está no arquivo .sha256.
+
+LICENÇAS
+A imagem reúne programas de terceiros, cada um com a sua licença, disponível
+no sistema em /usr/share/doc/<pacote>/copyright.
+
+Código e documentação: https://github.com/jvieiradc/labpamOS

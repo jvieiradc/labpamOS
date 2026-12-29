@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=KGeography
+Name[pt]=KGeography
+Name[pt_BR]=KGeography
+GenericName=Geography Trainer
+GenericName[pt]=Treinar Geografia
+GenericName[pt_BR]=Treinador de Geografia
+Comment=A Geography Learning Program
+Comment[pt]=Um Programa de Aprendizagem de Geografia
+Comment[pt_BR]=Um programa para aprender geografia
+Exec=kgeography
+Icon=kgeography
+Type=Application
+X-DocPath=kgeography/index.html
+Categories=Geography;KDE;Qt;menulibre-ensino-de-ciências-naturais;
+X-DBUS-ServiceName=org.kde.kgeography

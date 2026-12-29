@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Exec=kalzium -qwindowtitle %c
+Icon=kalzium
+X-DocPath=kalzium/index.html
+Comment=KDE Periodic Table of Elements
+Comment[pt]=Tabela Periódica de Elementos do KDE
+Comment[pt_BR]=Tabela Periódica dos Elementos do KDE
+Terminal=false
+Name=Kalzium
+Name[pt]=Kalzium
+Name[pt_BR]=Kalzium
+GenericName=Periodic Table of Elements
+GenericName[pt]=Tabela Periódica de Elementos
+GenericName[pt_BR]=Tabela Periódica dos Elementos
+Categories=Chemistry;KDE;Qt;Science;menulibre-ensino-de-ciências;

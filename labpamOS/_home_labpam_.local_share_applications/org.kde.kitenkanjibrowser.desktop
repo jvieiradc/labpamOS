@@ -1,0 +1,11 @@
+[Desktop Entry]
+Exec=kitenkanjibrowser
+Name=Kanji Browser
+Name[pt]=Selector de Kanji
+Name[pt_BR]=Navegador do Kanji
+X-DocPath=kiten/kanji-list.html
+Type=Application
+Icon=kiten
+NoDisplay=true
+Categories=KDE;Languages;Qt;menulibre-ensino-de--idiomas;
+X-DBUS-ServiceName=org.kde.kitenkanjibrowser

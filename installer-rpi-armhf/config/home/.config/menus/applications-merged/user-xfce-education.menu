@@ -1,0 +1,19 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-education</Name>
+    <Directory>xfce-education.directory</Directory>
+    <Include>
+        <Filename>arduino.desktop</Filename>
+        <Filename>idle.desktop</Filename>
+        <Filename>idle-python3.9.desktop</Filename>
+        <Filename>python3.9.desktop</Filename>
+        <Filename>squeak.desktop</Filename>
+        <Filename>scratch.desktop</Filename>
+        <Filename>org.kde.gcompris.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>

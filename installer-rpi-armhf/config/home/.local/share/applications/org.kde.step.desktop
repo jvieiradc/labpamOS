@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Exec=step -qwindowtitle %c -qwindowicon step
+Icon=step
+MimeType=application/x-step;
+X-DocPath=step/index.html
+Terminal=false
+Name=Step
+Name[pt]=Step
+Name[pt_BR]=Step
+GenericName=Interactive Physical Simulator
+GenericName[pt]=Simulador de Física Interactivo
+GenericName[pt_BR]=Simulador de Física interativo
+Comment=Simulate physics experiments
+Comment[pt]=Simular experiências de física
+Comment[pt_BR]=Simula experimentos de física
+Categories=KDE;Physics;Qt;menulibre-ensino-de-ciências;
+X-DBUS-ServiceName=org.kde.step

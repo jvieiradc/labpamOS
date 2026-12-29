@@ -1,0 +1,37 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-science</Name>
+    <Directory>xfce-science.directory</Directory>
+    <Include>
+        <Filename>scilab.desktop</Filename>
+        <Filename>scilab-adv-cli.desktop</Filename>
+        <Filename>scilab-cli.desktop</Filename>
+        <Filename>jmol.desktop</Filename>
+        <Filename>org.kde.kalzium.desktop</Filename>
+        <Filename>org.kde.marble.desktop</Filename>
+        <Filename>org.stellarium.Stellarium.desktop</Filename>
+        <Filename>openuniverse.desktop</Filename>
+        <Filename>org.kde.kstars.desktop</Filename>
+        <Filename>org.kde.rocs.desktop</Filename>
+        <Filename>org.kde.kalgebra.desktop</Filename>
+        <Filename>org.kde.cantor.desktop</Filename>
+        <Filename>marble_geo.desktop</Filename>
+        <Filename>Rcmdr.desktop</Filename>
+        <Filename>R.desktop</Filename>
+        <Filename>org.gnu.pspp.desktop</Filename>
+        <Filename>scinotes.desktop</Filename>
+        <Filename>org.kicad.bitmap2component.desktop</Filename>
+        <Filename>org.kicad.kicad.desktop</Filename>
+        <Filename>org.kicad.pcbcalculator.desktop</Filename>
+        <Filename>org.kicad.eeschema.desktop</Filename>
+        <Filename>org.kicad.pcbnew.desktop</Filename>
+        <Filename>qelectrotech.desktop</Filename>
+        <Filename>org.kicad.gerbview.desktop</Filename>
+        <Filename>xcos.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>

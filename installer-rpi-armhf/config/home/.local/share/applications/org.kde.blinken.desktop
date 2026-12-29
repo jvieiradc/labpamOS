@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=Blinken
+Name[pt]=Blinken
+Name[pt_BR]=Blinken
+GenericName=Memory Enhancement Game
+GenericName[pt]=Jogo de Estímulo da Memória
+GenericName[pt_BR]=Jogo para desenvolvimento da memória
+X-DocPath=blinken/index.html
+Exec=blinken
+Icon=blinken
+Type=Application
+Comment=A memory enhancement game
+Comment[pt]=Um jogo antigo para melhorar a memória
+Comment[pt_BR]=Um jogo de desenvolvimento da memória
+Terminal=false
+Categories=Game;KDE;KidsGame;Qt;menulibre-ensino-de-idiomas;
+X-DBUS-ServiceName=org.kde.blinken

@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=bitmap2component
+Keywords=Bitmap;Converter;
+Type=Application
+Categories=Electronics;
+Exec=bitmap2component %f
+StartupWMClass=bitmap2component
+Name[en]=KiCad Image Converter
+Name[pt]=Conversor de imagens do KiCad
+Name[pt_br]=Conversor de imagens do KiCad
+Name=KiCad Image Converter
+GenericName[en]=Bitmap to Component Converter
+GenericName[pt]=Conversor de Bitmap para Componente
+GenericName[pt_br]=Conversor de bitmap para componente
+GenericName=Bitmap to Component Converter
+Comment[en]=Create a component from a bitmap for use with KiCad
+Comment[pt]=Crie um componente a partir de um bitmap para usar com o KiCad
+Comment[pt_br]=Crie um componente a partir de um bitmap para usar com o KiCad
+Comment=Create a component from a bitmap for use with KiCad
+X-AppStream-Ignore=true

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=IDLE (using Python-3.9)
+Comment=Integrated Development Environment for Python (using Python-3.9)
+Exec=/usr/bin/idle-python3.9
+Icon=/usr/share/pixmaps/python3.9.xpm
+Terminal=false
+Type=Application
+Categories=Application;menulibre-ensino-de-programação;
+StartupNotify=true

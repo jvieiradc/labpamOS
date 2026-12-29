@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=Parley
+Name[pt]=Parley
+Name[pt_BR]=Parley
+MimeType=application/x-kvtml;
+Exec=parley %u
+Icon=parley
+X-DocPath=parley/index.html
+Type=Application
+Terminal=false
+Categories=KDE;Languages;Qt;menulibre-ensino-de-idiomas;
+Comment=A program to help you memorize things.
+Comment[pt]=Um programa para o ajudar a memorizar coisas.
+Comment[pt_BR]=Um programa para ajudar na memorização.
+X-DBUS-ServiceName=org.kde.parley
+GenericName=Vocabulary Trainer
+GenericName[pt]=Treinar o Vocabulário
+GenericName[pt_BR]=Treinador de vocabulário

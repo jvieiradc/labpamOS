@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=Tux Paint
+Name[pt]=Tux Paint
+Name[pt_BR]=Tux Paint
+Type=Application
+Exec=tuxpaint
+Icon=tuxpaint
+Terminal=false
+Keywords=play;paint;draw;art;
+Categories=Art;Game;
+GenericName=Drawing program
+GenericName[pt]=Programa de desenho
+GenericName[pt_BR]=Programa de desenho
+Comment=A drawing program for children.
+Comment[pt]=Um programa de desenho para crianças.
+Comment[pt_BR]=Um programa de desenho para crianças.

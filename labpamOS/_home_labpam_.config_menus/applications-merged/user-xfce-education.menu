@@ -1,0 +1,50 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-education</Name>
+    <Directory>xfce-education.directory</Directory>
+    <Include>
+        <Filename>org.kde.kalzium_cml.desktop</Filename>
+        <Filename>scilab.desktop</Filename>
+        <Filename>scilab-adv-cli.desktop</Filename>
+        <Filename>scilab-cli.desktop</Filename>
+        <Filename>jmol.desktop</Filename>
+        <Filename>org.kde.kalzium.desktop</Filename>
+        <Filename>org.kde.marble.desktop</Filename>
+        <Filename>org.stellarium.Stellarium.desktop</Filename>
+        <Filename>openuniverse.desktop</Filename>
+        <Filename>org.kde.kstars.desktop</Filename>
+        <Filename>libreoffice-math.desktop</Filename>
+        <Filename>org.kde.rocs.desktop</Filename>
+        <Filename>org.kde.kalgebra.desktop</Filename>
+        <Filename>org.kde.cantor.desktop</Filename>
+        <Filename>marble_geo.desktop</Filename>
+        <Filename>marble_worldwind.desktop</Filename>
+        <Filename>Rcmdr.desktop</Filename>
+        <Filename>R.desktop</Filename>
+        <Filename>org.gnu.pspp.desktop</Filename>
+        <Filename>ggobi.desktop</Filename>
+        <Filename>org.kde.kturtle.desktop</Filename>
+        <Filename>scratch.desktop</Filename>
+        <Filename>scinotes.desktop</Filename>
+        <Filename>jupyter-notebook.desktop</Filename>
+        <Filename>net.minetest.minetest.desktop</Filename>
+        <Filename>arduino.desktop</Filename>
+        <Filename>org.fritzing.Fritzing.desktop</Filename>
+        <Filename>pcb.desktop</Filename>
+        <Filename>org.kicad.bitmap2component.desktop</Filename>
+        <Filename>org.kicad.kicad.desktop</Filename>
+        <Filename>org.kicad.pcbcalculator.desktop</Filename>
+        <Filename>org.kicad.eeschema.desktop</Filename>
+        <Filename>org.kicad.pcbnew.desktop</Filename>
+        <Filename>qelectrotech.desktop</Filename>
+        <Filename>org.kicad.gerbview.desktop</Filename>
+        <Filename>xcos.desktop</Filename>
+        <Filename>tuxpaint.desktop</Filename>
+        <Filename>org.kde.gcompris.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>

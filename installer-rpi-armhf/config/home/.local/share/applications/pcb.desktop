@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=gEDA PCB
+Name[pt_BR]=gEDA PCB
+GenericName=gEDA PCB Layout Editor
+GenericName[pt_BR]=Editor de Layout gEDA PCB
+Comment=Create and edit printed circuit board layouts
+Type=Application
+Exec=pcb %f
+Icon=pcb
+MimeType=application/x-pcb-layout;application/x-pcb-footprint;
+Categories=Electronics;Engineering;Graphics;

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Exec=khangman -qwindowtitle "%c" %i
+Icon=khangman
+X-DocPath=khangman/index.html
+Comment=KDE Hangman Game
+Comment[pt]=Jogo da Forca do KDE
+Comment[pt_BR]=Jogo da forca do KDE
+GenericName=Hangman Game
+GenericName[pt]=Jogo da Forca
+GenericName[pt_BR]=Jogo da forca
+Terminal=false
+Name=KHangMan
+Name[pt]=KHangMan
+Name[pt_BR]=KHangMan
+Categories=Game;KDE;KidsGame;Languages;Qt;menulibre-ensino-de-idiomas;
+X-DBUS-ServiceName=org.kde.khangman

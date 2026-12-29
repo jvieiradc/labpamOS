@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Kalzium
+Name[pt]=Kalzium
+Name[pt_BR]=Kalzium
+Exec=kalzium -qwindowtitle %c -molecule %f
+NoDisplay=true
+Type=Application
+Icon=kalzium
+MimeType=chemical/x-cml;
+Categories=menulibre-ensino-de-ciências-naturais;

@@ -1,0 +1,26 @@
+[Desktop Entry]
+Type=Application
+Name=Scribus
+Comment=Page Layout and Publication
+Comment[pt]=Publicação no Ecrã
+Comment[pt_BR]=Publicação do Ambiente de Trabalho
+GenericName=Page Layout (Development)
+GenericName[pt]=Edição Electrónica
+GenericName[pt_BR]=Editoração eletrônica
+TryExec=scribus
+Exec=scribus %f
+Icon=scribus
+Terminal=false
+MimeType=application/vnd.scribus;
+Categories=Electronics;Publishing;Qt;
+StartupWMClass=scribus
+DocPath=scribus
+StartupNotify=false
+X-AppInstall-Package=scribus
+X-AppInstall-Section=main
+X-KDE-SubstituteUID=false
+X-KDE-Username=
+
+[X-Property::X-KDE-NativeExtension]
+Type=QString
+Value=.sla

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=eeschema
+Type=Application
+Categories=Electronics;Graphics;Science;
+Exec=eeschema %f
+MimeType=application/x-kicad-schematic;
+Name=Eeschema (Standalone)
+Keywords=Schematic;Editor;
+GenericName=Electronic schematic capture
+Comment=KiCad electronic schematic design (standalone)

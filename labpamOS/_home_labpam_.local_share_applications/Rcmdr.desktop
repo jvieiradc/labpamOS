@@ -1,0 +1,9 @@
+[Desktop Entry]
+Categories=Math;menulibre-pesquisas--educacionais;
+Comment=Graphical interface to the R environment for statistical computing 
+Exec=sh -c 'R_DEFAULT_PACKAGES="$R_DEFAULT_PACKAGES Rcmdr" R "$@"'
+Icon=/usr/lib/R/site-library/Rcmdr/etc/linux/Rcmdr.svg
+Name=R Commander
+Terminal=true
+Type=Application
+X-KDE-SubstituteUID=false

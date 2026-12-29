@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=KAlgebra
+Name[pt]=KAlgebra
+Name[pt_BR]=KAlgebra
+GenericName=Graph Calculator
+GenericName[pt]=Calculadora Gráfica
+GenericName[pt_BR]=Calculadora gráfica
+Comment=Math Expression Solver and Plotter
+Comment[pt]=Resolução e Desenho de Expressões Matemáticas
+Comment[pt_BR]=Solucionador e visualizador de expressões matemáticas
+Exec=kalgebra %u
+MimeType=application/x-kalgebra;
+Icon=kalgebra
+Type=Application
+X-DocPath=kalgebra/index.html
+Terminal=false
+Categories=KDE;Math;Qt;Science;menulibre-ensino-de-matemática;
+X-DBUS-ServiceName=org.kde.kalgebra

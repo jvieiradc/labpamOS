@@ -1,0 +1,22 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=pcbcalculator
+Type=Application
+Categories=Electronics;
+Exec=pcb_calculator
+StartupWMClass=pcb_calculator
+Name[en]=KiCad PCB Calculator
+Name[pt]=Calculadora PCI do KiCad
+Name[pt_br]=Calculadora PCI do KiCad
+Name=KiCad PCB Calculator
+Keywords=PCB;Caculator;
+GenericName[en]=PCB Calculator
+GenericName[pt]=Calculadora de PCI
+GenericName[pt_br]=Calculadora da PCI
+GenericName=PCB Calculator
+Comment[en]=Calculator for various electronics-related computations
+Comment[pt]=Calculadora para vários cálculos relacionados à eletrônica
+Comment[pt_br]=Calculadora para vários cálculos relacionados à eletrônica
+Comment=Calculator for various electronics-related computations
+X-AppStream-Ignore=true

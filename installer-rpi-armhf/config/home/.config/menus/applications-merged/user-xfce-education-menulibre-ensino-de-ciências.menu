@@ -1,0 +1,30 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-education</Name>
+    <Directory>xfce-education.directory</Directory>
+<Menu>
+    <Name>menulibre-ensino-de-ciências</Name>
+    <Directory>menulibre-ensino-de-ciências.directory</Directory>
+    <Include>
+        <Filename>org.kde.kturtle.desktop</Filename>
+        <Filename>etoys.desktop</Filename>
+        <Filename>org.kde.kalzium.desktop</Filename>
+        <Filename>org.kde.step.desktop</Filename>
+        <Filename>org.stellarium.Stellarium.desktop</Filename>
+        <Filename>openuniverse.desktop</Filename>
+        <Filename>org.kde.marble.desktop</Filename>
+        <Filename>marble_kml.desktop</Filename>
+        <Filename>marble_gpx.desktop</Filename>
+        <Filename>marble_kmz.desktop</Filename>
+        <Filename>marble_shp.desktop</Filename>
+        <Filename>marble_geojson.desktop</Filename>
+        <Filename>org.kde.kstars.desktop</Filename>
+        <Filename>org.kde.kgeography.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>
+</Menu>

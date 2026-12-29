@@ -1,0 +1,23 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=kicad
+Type=Application
+Categories=Electronics;
+Exec=kicad %f
+StartupWMClass=kicad
+Keywords=Kicad;Projectmanager;
+MimeType=application/x-kicad-project;
+Name[en]=KiCad
+Name[pt]=KiCad
+Name[pt_br]=KiCad
+Name=KiCad
+GenericName[en]=EDA Suite
+GenericName[pt]=Conjunto de ferramentas EDA
+GenericName[pt_br]=Conjunto de ferramentas EDA
+GenericName=EDA Suite
+Comment[en]=Suite of tools for schematic design and circuit board layout
+Comment[pt]=Um conjunto de ferramentas para fazer o desenho esquemático e o layout de placa de circuito impresso
+Comment[pt_br]=Um conjunto de ferramentas para fazer o desenho esquemático e o layout de placa de circuito impresso
+Comment=Suite of tools for schematic design and circuit board layout
+X-Desktop-File-Install-Version=0.22

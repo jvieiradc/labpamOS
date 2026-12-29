@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=GCompris
+Name[pt]=GCompris
+Name[pt_BR]=GCompris
+GenericName=Educational Game for Children
+GenericName[pt]=Jogo Educativo para Crianças
+GenericName[pt_BR]=Jogo educacional para crianças
+Comment=Multi-Activity Educational game for children 2 to 10
+Comment[pt]=Jogo educativo multi-actividades para crianças dos 2 aos 10 anos
+Comment[pt_BR]=Jogo educacional com várias atividades para crianças de 2 a 10 anos
+Exec=gcompris-qt
+Icon=gcompris-qt
+Terminal=false
+Type=Application
+Categories=Game;KidsGame;
+StartupNotify=true
+X-DocPath=gcompris/index.html

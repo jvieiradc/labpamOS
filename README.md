@@ -1,0 +1,63 @@
+# labpamOS
+
+*[Read this in English](README.en.md)*
+
+Sistema operacional para laboratórios de informática educativa, baseado em
+Debian com a interface XFCE. Já vem em português, com os programas
+educacionais instalados e organizados em menus por área de ensino, e funciona
+sem internet.
+
+O projeto nasceu na pesquisa de mestrado do autor na Universidade Federal do
+Ceará (UFC), concluída em 2023. Veja o [histórico](docs/historico.md).
+
+## O que vem instalado
+
+| Menu | Exemplos |
+|---|---|
+| Ensino de Ciências | Kalzium, KStars, Stellarium, Marble, Step |
+| Ensino de Matemática | GeoGebra, KAlgebra, KBruch, Kig, KmPlot |
+| Ensino de Idiomas | Kanagram, KHangMan, KLettres, KWordQuiz, Parley |
+| Ensino de Programação | Scratch, KTurtle, Arduino, Python (IDLE), Squeak |
+
+Também há LibreOffice, GIMP, Audacity, GCompris e eletrônica (Fritzing,
+KiCad, QElectroTech). A seleção varia um pouco entre as plataformas; as
+listas completas estão em [`docs/pacotes/`](docs/pacotes/).
+
+## Plataformas
+
+| Plataforma | Base | Situação |
+|---|---|---|
+| Raspberry Pi 3 e 4 | Raspberry Pi OS 11 (armhf) | Candidata gerada, em teste |
+| TV Box (Rockchip RK3228/RK3229) | Debian 11 (armhf) | Pronta, em revisão para publicação |
+| PC | Debian 12 (amd64) | Pronta, em revisão para publicação |
+
+## Baixar e instalar
+
+As imagens ainda não foram publicadas. Elas ficarão no Zenodo, e os links
+estarão em [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md), com os códigos de
+verificação. O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md).
+
+**Usuário e senha iniciais (Raspberry Pi):** `labpam` / `labpam`. Troque a
+senha no primeiro uso.
+
+## Estrutura do repositório
+
+| Pasta | Conteúdo |
+|---|---|
+| [`installer-rpi-armhf/`](installer-rpi-armhf/) | Configuração e scripts da versão Raspberry Pi |
+| [`installer-armhf/`](installer-armhf/) | Informações da versão TV Box |
+| [`installer-amd64/`](installer-amd64/) | Informações da versão PC |
+| [`labpamOS/`](labpamOS/) | Material original da personalização: menus, atalhos e temas |
+| [`docs/`](docs/) | Instalação, geração da imagem, arquitetura, histórico e pacotes |
+| [`zenodo/`](zenodo/) | Textos que acompanham as imagens publicadas |
+
+## Licença
+
+Os scripts, a configuração e a documentação originais usam a licença
+[MIT](LICENSE). Temas, logotipos e programas de terceiros mantêm as próprias
+licenças: veja [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+
+## Como citar
+
+Use o botão "Cite this repository" do GitHub ou o arquivo
+[`CITATION.cff`](CITATION.cff).

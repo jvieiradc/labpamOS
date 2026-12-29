@@ -1,0 +1,12 @@
+#!/bin/sh
+# Deixa a HDMI como saida de som padrao na primeira vez que cada HDMI aparece.
+# Depois disso vale a escolha do usuario, que o PulseAudio guarda sozinho.
+V="$HOME/.config/labpam-som-hdmi"; n=0
+while [ $n -lt 20 ]; do
+  S=$(pactl list short sinks 2>/dev/null | awk '/hdmi/{print $2; exit}')
+  if [ -n "$S" ]; then
+    grep -qxF "$S" "$V" 2>/dev/null || { pactl set-default-sink "$S" && echo "$S" >> "$V"; }
+    exit 0
+  fi
+  n=$((n+1)); sleep 1
+done

@@ -1,0 +1,6 @@
+# Opcional: se o Pi 4 travar com fonte fraca, acrescente estas linhas ao fim de /boot/config.txt
+# (kernel de 32 bits e 1,5 GHz; ficou estavel com a fonte que derrubava 64 bits a 1,8 GHz)
+[pi4]
+arm_64bit=0
+arm_boost=0
+[all]

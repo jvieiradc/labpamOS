@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Exec=kwordquiz %u -qwindowtitle %c -qwindowicon kwordquiz
+Icon=kwordquiz
+X-DocPath=kwordquiz/index.html
+MimeType=application/x-kvtml;
+Comment=A flashcard and vocabulary learning program
+Comment[pt]=Um programa de cartões e aprendizagem de vocabulário
+Comment[pt_BR]=Um programa de cartas para aprendizagem de vocabulário
+Name=KWordQuiz
+Name[pt]=KWordQuiz
+Name[pt_BR]=KWordQuiz
+GenericName=Flash Card Trainer
+GenericName[pt]=Treinador de Cartões
+GenericName[pt_BR]=Treinador de cartões
+Categories=KDE;Languages;Qt;menulibre-ensino-de--idiomas;
+X-DBUS-ServiceName=org.kde.kwordquiz

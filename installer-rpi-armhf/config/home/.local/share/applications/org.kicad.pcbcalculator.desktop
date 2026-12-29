@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Exec=pcb_calculator %f
+Keywords=PCB;Caculator;
+Icon=pcbcalculator
+Type=Application
+Categories=Electronics;Graphics;Science;
+Name=PCB Calculator
+GenericName=PCB Calculator
+Comment=Calculator for various electronics-related computations

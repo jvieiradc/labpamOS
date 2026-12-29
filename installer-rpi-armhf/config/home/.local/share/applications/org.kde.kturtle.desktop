@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=KTurtle
+Name[pt]=KTurtle
+Name[pt_BR]=KTurtle
+GenericName=Educational Programming Environment
+GenericName[pt]=Ambiente de Programação em Logo
+GenericName[pt_BR]=Ambiente de programação educacional
+Comment=Educational Programming Environment
+Comment[pt]=Ambiente de Programação Educativo
+Comment[pt_BR]=Ambiente de programação educacional
+Exec=kturtle -qwindowtitle %c
+Icon=kturtle
+X-DocPath=kturtle/index.html
+Type=Application
+Categories=ComputerScience;KDE;Qt;X-KDE-Edu-Misc;menulibre-ensino-de-programação;
+X-DBUS-ServiceName=org.kde.kturtle

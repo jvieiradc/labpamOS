@@ -1,0 +1,23 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=gerbview
+Type=Application
+Categories=Electronics;
+Exec=gerbview %F
+StartupWMClass=gerbview
+MimeType=application/x-gerber;application/x-excellon;application/x-gerber-job
+Name[en]=KiCad Gerber Viewer
+Name[pt]=Visualizador do KiCad Gerber
+Name[pt_br]=Visualizador do KiCad Gerber
+Name=KiCad Gerber Viewer
+GenericName[en]=Gerber File Viewer
+GenericName[pt]=Visualizador de arquivo Gerber
+GenericName[pt_br]=Visualizador de arquivo Gerber
+GenericName=Gerber File Viewer
+Comment[en]=View Gerber files
+Comment[pt]=Ver arquivos Gerber
+Comment[pt_br]=Ver arquivos Gerber
+Comment=View Gerber files
+Keywords=PCB;Gerber
+X-AppStream-Ignore=true

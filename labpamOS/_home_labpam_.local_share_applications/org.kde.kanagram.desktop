@@ -1,0 +1,16 @@
+[Desktop Entry]
+Name=Kanagram
+Name[pt]=Kanagram
+Name[pt_BR]=Kanagram
+Exec=kanagram
+Icon=kanagram
+Type=Application
+X-DocPath=kanagram/index.html
+Comment=KDE Letter Order Game
+Comment[pt]=Jogo de Ordenação de Letras do KDE
+Comment[pt_BR]=Jogo de ordenação de letras do KDE
+GenericName=Letter Order Game
+GenericName[pt]=Jogo de Ordenação de Letras do KDE
+GenericName[pt_BR]=Jogo de ordenação de letras
+Categories=Game;KDE;KidsGame;Languages;Qt;menulibre-ensino-de--idiomas;
+X-DBUS-ServiceName=org.kde.kanagram

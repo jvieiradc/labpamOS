@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Name=QElectroTech 
+TryExec=qelectrotech
+Exec=qelectrotech %F
+Icon=qelectrotech
+Terminal=false
+Type=Application
+MimeType=application/x-qet-project;application/x-qet-element;application/x-qet-titleblock;
+Categories=Electricity;Electronics;Engineering;Qt;VectorGraphics;
+Keywords=Graphics;Science;Electricity;Engineering;
+Comment=Edit electrical diagrams.
+Comment[pt]=Criar esquemas eléctricos.
+GenericName=Electrical diagram editor
+GenericName[pt]=Editor de esquemas eléctricos.

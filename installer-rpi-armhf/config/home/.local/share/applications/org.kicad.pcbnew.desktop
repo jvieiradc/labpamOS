@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Keywords=PCB;Circuit;Layout;Design;Editor;Footprint;
+Icon=pcbnew
+Type=Application
+Categories=Electronics;Graphics;Science;
+Exec=pcbnew %f
+MimeType=application/x-kicad-pcb;
+Name=Pcbnew (Standalone)
+GenericName=PCB layout
+Comment=KiCad printed circuit board layout (standalone)

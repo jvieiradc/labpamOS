@@ -1,0 +1,19 @@
+# Imagens de disco — grandes demais para o git, hospedadas separadamente (ver docs/SHA256SUMS.md)
+installer-amd64/**/images/
+installer-armhf/**/images/
+installer-rpi-armhf/**/images/
+*.iso
+*.img
+*.img.gz
+
+# Diversos
+.DS_Store
+*.swp
+
+# Compactadas
+*.img.xz
+*.gz
+*.squashfs
+
+# Material com o brasao da UFC
+labpamOS/eduOS/

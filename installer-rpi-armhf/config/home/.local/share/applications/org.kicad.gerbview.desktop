@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=gerbview
+Type=Application
+Categories=Electronics;Graphics;Science;
+Exec=gerbview %f
+MimeType=application/x-gerber;application/x-excellon
+Keywords=PCB;Viewer;
+Name=GerbView
+GenericName=Gerber File Viewer
+Comment=View Gerber files

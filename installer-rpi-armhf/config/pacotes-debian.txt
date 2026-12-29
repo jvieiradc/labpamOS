@@ -1,0 +1,5 @@
+fbb7f42c846c10d4afcfbede21f2d71ef897ffef211c339fb30ece65de86da03 pool/main/k/kalgebra/kalgebra_20.12.1-1_armhf.deb
+67c0653f79a9a163234678a6f3db6808a437b5848967ccdcc89440b1209a0ce7 pool/main/k/kalgebra/kalgebra-common_20.12.1-1_armhf.deb
+c440a2173719df7c7cac9bb8078540adc2ae43d2e2ec475b95c70f58899de71e pool/main/q/qtwebengine-opensource-src/libqt5webengine-data_5.15.2+dfsg-3_all.deb
+40fbcfdfab4973cead4e2411c410aa5dcfa2dbc51707a7944717968eeca51fb7 pool/main/q/qtwebengine-opensource-src/libqt5webenginecore5_5.15.2+dfsg-3_armhf.deb
+02a34ffce642e4214ae300a6e9d2b162a58dccfeb5b209c468014c9da0053f6b pool/main/q/qtwebengine-opensource-src/libqt5webenginewidgets5_5.15.2+dfsg-3_armhf.deb

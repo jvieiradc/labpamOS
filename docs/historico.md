@@ -1,0 +1,31 @@
+# Histórico do projeto
+
+## facedux (predecessor, concluído em 2023)
+
+Primeira tentativa de padronizar um sistema operacional para os laboratórios
+educacionais. Customização de interface sobre base Debian, com foco em
+apresentar softwares educacionais organizados por categoria. Imagem
+disponível apenas para PC (amd64): `facedux-1.0-desktop-amd64.iso`.
+
+## labpamOS (versão atual)
+
+Evolução direta do facedux, com a mesma proposta — customizar e padronizar
+um sistema operacional para laboratórios educacionais — usando Debian como
+base e XFCE como interface gráfica. A customização estrutura menus com os
+softwares educacionais divididos por categoria (Ciências Naturais,
+Matemática, Idiomas, Pesquisas Educacionais, além das categorias padrão do
+XFCE: Desenvolvimento, Escritório, Eletrônica, Gráficos, Multimídia, Rede,
+Jogos, Sistema, etc.).
+
+O projeto foi concluído em 2023 como parte da dissertação de mestrado do
+autor, no Programa de Pós-Graduação em Tecnologias Educacionais (PPGTE) da
+Universidade Federal do Ceará (UFC).
+
+Alvos de hardware:
+
+- **PC (amd64):** `labpamOS-1.0-desktop-amd64-002.iso`.
+- **TV Box (armhf):** imagens `labpamOS-beta-*-armhf-*.gz`, para hardware
+  baseado em SoC Rockchip (RK3228/RK3229, identificado pelos device trees
+  presentes na imagem).
+- **Raspberry Pi (armhf):** a imagem original não foi localizada. A versão foi
+  refeita em dezembro de 2026, com a TV Box como referência.

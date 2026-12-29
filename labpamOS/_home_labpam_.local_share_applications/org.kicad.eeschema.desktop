@@ -1,0 +1,26 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=eeschema
+Type=Application
+Categories=Electronics;
+Exec=eeschema %f
+StartupWMClass=eeschema
+MimeType=application/x-kicad-schematic;
+Name[en]=KiCad Schematic Editor (Standalone)
+Name[pt]=Editor de esquemas do KiCad (independente)
+Name[pt_br]=Editor de esquemas do KiCad (independente)
+Name=KiCad Schematic Editor (Standalone)
+GenericName[en]=Schematic Capture Tool
+GenericName[pt]=Ferramenta de captura do esquema
+GenericName[pt_br]=Ferramenta de captura do esquema
+GenericName=Schematic Capture Tool
+Comment[en]=Standalone schematic editor for KiCad schematics
+Comment[pt]=Editor autônomo de esquemas para os esquemas do KiCad
+Comment[pt_br]=Editor autônomo de esquemas para os esquemas do KiCad
+Comment=Standalone schematic editor for KiCad schematics
+Keywords[en]=eeschema
+Keywords[pt]=eeschema
+Keywords[pt_br]=eeschema
+Keywords=eeschema
+X-AppStream-Ignore=true

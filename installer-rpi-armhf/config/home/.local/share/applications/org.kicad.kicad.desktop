@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Terminal=false
+Icon=kicad
+Type=Application
+Categories=Electronics;Graphics;Science;
+Exec=kicad %f
+Keywords=Kicad;Projectmanager;
+MimeType=application/x-kicad-project;
+Name=KiCad
+GenericName=EDA Suite
+Comment=Electronic Design Automation suite
+X-Desktop-File-Install-Version=0.22

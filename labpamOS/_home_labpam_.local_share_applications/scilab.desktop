@@ -1,0 +1,12 @@
+[Desktop Entry]
+Comment=Scientific software package for numerical computations
+Exec=scilab -f %f
+GenericName=Scientific Software Package
+Icon=scilab
+MimeType=application/x-scilab-sci;application/x-scilab-sce;application/x-scilab-tst;application/x-scilab-dem;application/x-scilab-sod;application/x-scilab-xcos;application/x-scilab-zcos;application/x-scilab-bin;application/x-scilab-cosf;application/x-scilab-cos;
+Name=Scilab
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=Math;menulibre-ensino-de-ciências-naturais;
+Keywords=Science;Math;Numerical;Simulation

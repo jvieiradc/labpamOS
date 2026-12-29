@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Exec=klettres -qwindowtitle %c -qwindowicon klettres
+Icon=klettres
+X-DocPath=klettres/index.html
+Comment=a KDE program to learn the alphabet
+Comment[pt]=Um programa do KDE para aprender o alfabeto
+Comment[pt_BR]=Um programa do KDE para aprender o alfabeto
+Terminal=false
+Name=KLettres
+Name[pt]=KLettres
+Name[pt_BR]=KLettres
+GenericName=Learn The Alphabet
+GenericName[pt]=Aprender o Alfabeto
+GenericName[pt_BR]=Aprenda o alfabeto
+Categories=KDE;Languages;Qt;menulibre-ensino-de-idiomas;
+X-DBUS-ServiceName=org.kde.kletters

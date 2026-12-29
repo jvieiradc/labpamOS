@@ -1,0 +1,21 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-education</Name>
+    <Directory>xfce-education.directory</Directory>
+<Menu>
+    <Name>menulibre-pesquisas--educacionais</Name>
+    <Directory>menulibre-pesquisas--educacionais.directory</Directory>
+    <Include>
+        <Filename>org.kde.gcompris.desktop</Filename>
+        <Filename>Rcmdr.desktop</Filename>
+        <Filename>R.desktop</Filename>
+        <Filename>org.gnu.pspp.desktop</Filename>
+        <Filename>ggobi.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>
+</Menu>

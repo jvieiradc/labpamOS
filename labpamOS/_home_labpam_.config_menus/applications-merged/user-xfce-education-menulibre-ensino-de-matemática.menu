@@ -1,0 +1,26 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+    "http://www.freedesktop.org/standards/menu-spec/menu-1.0.dtd">
+<!-- Do not edit manually - generated and managed by xdg-desktop-menu -->
+<Menu>
+    <Name>Applications</Name>
+<Menu>
+    <Name>xfce-education</Name>
+    <Directory>xfce-education.directory</Directory>
+<Menu>
+    <Name>menulibre-ensino-de-matemática</Name>
+    <Directory>menulibre-ensino-de-matemática.directory</Directory>
+    <Include>
+        <Filename>org.kde.cantor.desktop</Filename>
+        <Filename>geogebra.desktop</Filename>
+        <Filename>org.kde.kalgebra.desktop</Filename>
+        <Filename>org.kde.kbruch.desktop</Filename>
+        <Filename>org.kde.kig.desktop</Filename>
+        <Filename>org.kde.kmplot.desktop</Filename>
+        <Filename>libreoffice-math.desktop</Filename>
+        <Filename>org.kde.rocs.desktop</Filename>
+        <Filename>marble_geo.desktop</Filename>
+        <Filename>xcas.desktop</Filename>
+    </Include>
+</Menu>
+</Menu>
+</Menu>

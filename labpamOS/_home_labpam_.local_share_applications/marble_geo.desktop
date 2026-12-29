@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Exec=marble --geo-uri=%u
+Icon=marble
+Name=Marble
+Name[pt]=Marble
+Name[pt_BR]=Marble
+MimeType=x-scheme-handler/geo;
+NoDisplay=true
+Categories=menulibre-ensino-de-ciências-naturais;

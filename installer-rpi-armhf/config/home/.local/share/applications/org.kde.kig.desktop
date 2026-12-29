@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name=Kig
+Name[pt]=Kig
+Name[pt_BR]=Kig
+GenericName=Interactive Geometry
+GenericName[pt]=Geometria Interactiva
+GenericName[pt_BR]=Geometria interativa
+Comment=Explore Geometric Constructions
+Comment[pt]=Explorar Construções Geométricas
+Comment[pt_BR]=Explorar construções geométricas
+Exec=kig %U --qwindowtitle %c
+MimeType=application/x-kig;application/x-kgeo;
+Icon=kig
+Type=Application
+X-DocPath=kig/index.html
+Terminal=false
+Categories=KDE;Math;Qt;menulibre-ensino-de-matemática;
+X-DBUS-ServiceName=org.kde.kig

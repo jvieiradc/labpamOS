@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.1
+Type=Application
+Name=GCompris
+GenericName=Jogo educacional para crianças
+Comment=Jogo educacional com várias atividades para crianças de 2 a 10 anos
+Icon=gcompris-qt
+Exec=gcompris-qt
+Actions=
+Categories=Game;KidsGame;
+StartupNotify=true

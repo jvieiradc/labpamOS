@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Exec=rocs %u -qwindowtitle %c
+Icon=rocs
+X-DocPath=rocs/index.html
+MimeType=application/x-rocs;
+Name=Rocs
+Name[pt]=Rocs
+Name[pt_BR]=Rocs
+GenericName=Rocs Graph Theory
+GenericName[pt]=Teoria dos Grafos - Rocs
+GenericName[pt_BR]=Teoria dos grafos de Rocs
+Comment=Graph Theory Tool for Professors and Students.
+Comment[pt]=Ferramenta de Teoria dos Grafos para Professores e Alunos.
+Comment[pt_BR]=Ferramenta de teoria de grafos para professores e alunos.
+Categories=KDE;Math;Qt;menulibre-ensino-de-matemática;
+X-DBUS-ServiceName=org.kde.rocs

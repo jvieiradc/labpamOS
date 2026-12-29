@@ -1,0 +1,17 @@
+[Desktop Entry]
+Name=Cantor
+Name[pt]=Cantor
+Name[pt_BR]=Cantor
+Exec=cantor -qwindowicon cantor -qwindowtitle %c %U
+Icon=cantor
+Type=Application
+X-DocPath=cantor/index.html
+GenericName=Frontend to Mathematical Software
+GenericName[pt]=Interface de Aplicações Matemáticas
+GenericName[pt_BR]=Interface para software de matemática
+Comment=KDE Frontend to Mathematical Software
+Comment[pt]=Interface para o KDE de Aplicações Matemáticas
+Comment[pt_BR]=Interface do KDE para software de matemática
+Categories=KDE;Math;Qt;menulibre-ensino-de-matemática;
+MimeType=application/x-cantor;
+X-DBUS-ServiceName=org.kde.cantor

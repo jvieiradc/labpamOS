@@ -1,0 +1,18 @@
+[Desktop Entry]
+GenericName=Japanese Reference/Study Tool
+GenericName[pt]=Ferramenta de Estudo de Japonês
+GenericName[pt_BR]=Ferramenta de estudo/referência em japonês
+Comment=Japanese Reference and Study Tool
+Comment[pt]=Ferramenta de Estudo e Referência de Japonês
+Comment[pt_BR]=Ferramenta de estudo e referência em japonês
+X-DocPath=kiten/index.html
+X-DBUS-StartupType=Unique
+Exec=kiten -qwindowtitle %c -qwindowicon kiten
+Name=Kiten
+Name[pt]=Kiten
+Name[pt_BR]=Kiten
+Terminal=false
+Type=Application
+Icon=kiten
+Categories=KDE;Languages;Qt;menulibre-ensino-de-idiomas;
+X-DBUS-ServiceName=org.kde.kiten

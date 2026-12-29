@@ -1,0 +1,42 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Stellarium
+Name[pt]=Stellarium
+Name[pt_BR]=Stellarium
+GenericName=Desktop planetarium
+GenericName[pt]=Planetário
+GenericName[pt_BR]=Planetário de ambiente de trabalho
+Exec=stellarium --startup-script=%f
+Icon=stellarium
+StartupNotify=false
+Terminal=false
+Categories=Astronomy;Science;menulibre-ensino-de-ciências;
+Comment=Planetarium
+Comment[pt]=Planetário
+Comment[pt_BR]=Planetário
+MimeType=application/x-stellarium-script;
+Actions=Window;Fullscreen;Debugmode;Scale;
+
+[Desktop Action Window]
+Name=Open in window
+Name[pt]=Abrir na janela
+Name[pt_BR]=Abrir em uma janela
+Exec=stellarium -f no
+
+[Desktop Action Fullscreen]
+Name=Open in fullscreen
+Name[pt]=Abrir em ecrã inteiro
+Name[pt_BR]=Abrir em tela cheia
+Exec=stellarium -f yes
+
+[Desktop Action Debugmode]
+Name=Open in debug mode
+Name[pt]=Abrir em modo de depuração
+Name[pt_BR]=Abrir em modo de depuração
+Exec=stellarium --dump-opengl-details
+
+[Desktop Action Scale]
+Name=Open in scale 200%
+Name[pt_BR]=Abrir em escala de 200%
+Exec=stellarium --scale-gui 2.0

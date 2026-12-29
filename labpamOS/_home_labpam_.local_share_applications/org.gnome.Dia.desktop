@@ -1,0 +1,18 @@
+[Desktop Entry]
+Name[pt]=Dia
+Name[pt_BR]=Dia
+Name=Dia
+GenericName[pt]=Editor de diagramas
+GenericName[pt_BR]=Editor de diagramas
+GenericName=Diagram Editor
+Comment[pt]=Edite os seus diagramas
+Comment[pt_BR]=Edite os seus diagramas
+Comment=Edit your Diagrams
+Type=Application
+Exec=dia %F
+Icon=org.gnome.Dia
+Terminal=false
+Categories=Electronics;GNOME;
+StartupNotify=true
+MimeType=application/x-dia-diagram;
+Keywords=graphic;diagram;vector;layout;

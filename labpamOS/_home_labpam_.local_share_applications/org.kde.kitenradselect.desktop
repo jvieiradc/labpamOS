@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.1
+Type=Application
+Name=Seletor de radicais
+NoDisplay=true
+Icon=kiten
+Exec=kitenradselect
+Actions=
+Categories=KDE;Languages;Qt;menulibre-ensino-de--idiomas;

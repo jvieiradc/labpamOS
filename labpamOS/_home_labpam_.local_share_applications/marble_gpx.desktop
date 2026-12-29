@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+TryExec=marble
+Exec=marble %F
+Name=Marble
+Name[pt]=Marble
+Name[pt_BR]=Marble
+NoDisplay=true
+GenericName=Virtual Globe
+GenericName[pt]=Globo Virtual
+GenericName[pt_BR]=Globo Virtual
+MimeType=application/gpx+xml;
+Icon=marble
+Categories=Geography;KDE;Qt;menulibre-ensino-de-ciências-naturais;
