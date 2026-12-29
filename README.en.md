@@ -55,10 +55,14 @@ Portuguese), package list and checksum.
 
 ## Download and install
 
-The images have not been published yet. They will be hosted on Zenodo, with
-links and checksums in [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md).
+| Platform | Download |
+|---|---|
+| PC | [Zenodo, DOI 10.5281/zenodo.25767547](https://doi.org/10.5281/zenodo.25767547) |
+| Raspberry Pi 3 and 4 | Coming soon |
+| TV box | Coming soon |
+
 Installation steps are in [`docs/instalacao.md`](docs/instalacao.md) (in
-Portuguese).
+Portuguese), and checksums in [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md).
 
 **Initial user and password (Raspberry Pi and PC):** `labpam` / `labpam`.
 On the Raspberry Pi, change the password on first use. On a PC, you create your
@@ -96,3 +100,4 @@ licenses: see [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 ## Citation
 
 Use GitHub's "Cite this repository" button or [`CITATION.cff`](CITATION.cff).
+To cite the PC version, use DOI [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548).

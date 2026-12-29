@@ -55,9 +55,14 @@ lista de pacotes e o código de verificação.
 
 ## Baixar e instalar
 
-As imagens ainda não foram publicadas. Elas ficarão no Zenodo, e os links
-estarão em [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md), com os códigos de
-verificação. O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md).
+| Plataforma | Download |
+|---|---|
+| PC | [Zenodo, DOI 10.5281/zenodo.25767547](https://doi.org/10.5281/zenodo.25767547) |
+| Raspberry Pi 3 e 4 | Em preparação |
+| TV Box | Em preparação |
+
+O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md), e os códigos
+de verificação, em [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md).
 
 **Usuário e senha iniciais (Raspberry Pi e PC):** `labpam` / `labpam`. No
 Raspberry Pi, troque a senha no primeiro uso. No PC, você cria a sua ao
@@ -95,4 +100,5 @@ licenças: veja [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 ## Como citar
 
 Use o botão "Cite this repository" do GitHub ou o arquivo
-[`CITATION.cff`](CITATION.cff).
+[`CITATION.cff`](CITATION.cff). Para citar a versão para PC, use o DOI
+[10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548).

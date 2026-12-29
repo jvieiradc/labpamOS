@@ -14,7 +14,7 @@ Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo bot�
 | Campo | Valor |
 |---|---|
 | Resource type | Software |
-| Creator | Family name: Costa Neto; Given names: José Vieira da; Affiliation: Universidade Federal do Ceará; ORCID: 0000-0002-1579-8882 |
+| Creator | Family name: Vieira da Costa Neto; Given names: José; Affiliation: Universidade Federal do Ceará; ORCID: 0000-0002-1579-8882 |
 | License | Other (Open): a imagem reúne programas com licenças diferentes |
 | Language | Portuguese |
 | Related works | *Is supplemented by*: https://github.com/jvieiradc/labpamOS (URL) |

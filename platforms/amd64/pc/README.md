@@ -4,6 +4,7 @@
 |---|---|
 | **Versão** | 1.0, edição de 2023 (ISO `003`) |
 | **Arquivo** | `labpamOS-1.0-desktop-amd64-003.iso` (5,4 GB) |
+| **Download** | [Zenodo, DOI 10.5281/zenodo.25767547](https://doi.org/10.5281/zenodo.25767547) |
 | **Equipamento** | Computadores de 64 bits, com BIOS ou UEFI |
 | **Base** | Debian 12, interface XFCE 4.18 |
 | **Usuário e senha da ISO** | `labpam` / `labpam` |

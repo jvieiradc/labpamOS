@@ -1,5 +1,7 @@
 # Registro do Zenodo: PC
 
+**Publicado em 29/12/2026:** [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548)
+
 Os demais campos estão em [Publicação no Zenodo](../../../../docs/publicar-zenodo.md).
 
 | Campo | Valor |

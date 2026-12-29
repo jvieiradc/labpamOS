@@ -8,6 +8,10 @@ authors:
     family-names: "Costa Neto"
     orcid: "https://orcid.org/0000-0002-1579-8882"
     affiliation: "Universidade Federal do Ceará (UFC)"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25767548"
+    description: "labpamOS 1.0 para PC (ISO 003)"
 repository-code: "https://github.com/jvieiradc/labpamOS"
 license: MIT
 keywords:

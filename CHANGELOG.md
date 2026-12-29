@@ -9,7 +9,8 @@
 - Corrigida a primeira inicialização, que não ampliava o sistema para ocupar o
   cartão nem criava as chaves do SSH.
 
-### PC: edição de 2023 para publicação (003)
+### PC: edição de 2023 (003), publicada em 29/12/2026
+- Disponível no Zenodo: [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548).
 - Sistema de 2023, reempacotado em dezembro de 2026 para distribuição.
 - Chromium no lugar do Google Chrome, que não pode ser redistribuído.
 - Dados de uso removidos, SSH desligado e nomes dos menus de ensino corrigidos.
