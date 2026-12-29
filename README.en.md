@@ -46,7 +46,7 @@ links and checksums in [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md).
 Installation steps are in [`docs/instalacao.md`](docs/instalacao.md) (in
 Portuguese).
 
-**Initial user and password (Raspberry Pi):** `labpam` / `labpam`. Change the
+**Initial user and password (Raspberry Pi and PC):** `labpam` / `labpam`. Change the
 password on first use.
 
 ## Repository structure

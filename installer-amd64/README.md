@@ -3,6 +3,7 @@
 - **Hardware:** computadores de 64 bits (amd64).
 - **Base:** Debian 12.
 - **Versão atual:** 1.0 (002), em ISO inicializável.
+- **Usuário e senha iniciais:** `labpam` / `labpam`. Troque a senha no primeiro uso.
 - **Pacotes:** [`docs/pacotes/pc.tsv`](../docs/pacotes/pc.tsv).
 
 ## Versão anterior: facedux 1.0

@@ -45,7 +45,7 @@ As imagens ainda não foram publicadas. Elas ficarão no Zenodo, e os links
 estarão em [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md), com os códigos de
 verificação. O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md).
 
-**Usuário e senha iniciais (Raspberry Pi):** `labpam` / `labpam`. Troque a
+**Usuário e senha iniciais (Raspberry Pi e PC):** `labpam` / `labpam`. Troque a
 senha no primeiro uso.
 
 ## Estrutura do repositório
