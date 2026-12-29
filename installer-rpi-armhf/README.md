@@ -2,13 +2,12 @@
 
 | | |
 |---|---|
-| **Versão** | Candidata de dezembro de 2026 |
+| **Versão** | Dezembro de 2026 |
 | **Arquivo** | `labpamOS-rpi-armhf-bullseye.img.xz` (2,4 GB) |
 | **Equipamento** | Raspberry Pi 3 e Raspberry Pi 4, com a mesma imagem |
 | **Cartão** | microSD de 16 GB, no mínimo; 32 GB recomendado |
 | **Base** | Raspberry Pi OS 11 (Bullseye, 32 bits), interface XFCE |
 | **Usuário e senha iniciais** | `labpam` / `labpam` |
-| **Situação** | Gerada; falta testar em outro cartão, no Pi 3 e no Pi 4 |
 
 ## Origem e alterações
 

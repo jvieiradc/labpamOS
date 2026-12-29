@@ -2,7 +2,7 @@
 
 ## Em preparação
 
-### Raspberry Pi 3 e 4 (candidata)
+### Raspberry Pi 3 e 4
 - Primeira versão refeita, com os menus e o visual da versão TV Box.
 - Base Raspberry Pi OS 11 (Bullseye), uma só imagem para os dois modelos.
 - Scripts para configurar o sistema e gerar a imagem sem dados pessoais.

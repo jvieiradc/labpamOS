@@ -31,11 +31,3 @@ inicialização dela é específica do hardware Rockchip.
   traz um ajuste opcional que reduz o consumo do Pi 4.
 
 O processo está em [`gerar-imagem.md`](gerar-imagem.md).
-
-## Pendências antes de publicar
-
-- **Raspberry Pi:** testar a imagem final em outro cartão, no Pi 3 e no Pi 4.
-- **TV Box:** remover dados de uso e corrigir o nome do arquivo
-  (`lambpamOS`).
-- **PC:** nenhuma; a ISO 003 foi testada em máquina virtual.
-- **Depois:** atualizar a base Debian.

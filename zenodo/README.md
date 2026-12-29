@@ -3,11 +3,11 @@
 Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo botão
 **New version** do mesmo registro.
 
-| Plataforma | Formulário e descrição | Arquivo que acompanha a imagem | Situação |
-|---|---|---|---|
-| PC | [`pc.md`](pc.md) | [`LEIA-ME-pc.txt`](LEIA-ME-pc.txt) | Pronta para publicar |
-| Raspberry Pi | [`raspberry-pi.md`](raspberry-pi.md) | [`LEIA-ME-raspberry-pi.txt`](LEIA-ME-raspberry-pi.txt) | Aguarda teste em cartão |
-| TV Box | A preparar | A preparar | Aguarda [revisão](../installer-armhf/README.md) |
+| Plataforma | Formulário e descrição | Arquivo que acompanha a imagem |
+|---|---|---|
+| PC | [`pc.md`](pc.md) | [`LEIA-ME-pc.txt`](LEIA-ME-pc.txt) |
+| Raspberry Pi | [`raspberry-pi.md`](raspberry-pi.md) | [`LEIA-ME-raspberry-pi.txt`](LEIA-ME-raspberry-pi.txt) |
+| TV Box | A preparar | A preparar |
 
 ## Campos iguais em todos os registros
 

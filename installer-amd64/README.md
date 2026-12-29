@@ -7,7 +7,6 @@
 | **Equipamento** | Computadores de 64 bits, com BIOS ou UEFI |
 | **Base** | Debian 12, interface XFCE 4.18 |
 | **Usuário e senha da ISO** | `labpam` / `labpam` |
-| **Situação** | Pronta para publicação; [testada em máquina virtual](../docs/edicao-2023-pc.md#testes) |
 
 A ISO inicia pelo pendrive sem instalar nada e inclui o instalador Calamares.
 
