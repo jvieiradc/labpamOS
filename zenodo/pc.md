@@ -22,18 +22,18 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 > com programas educacionais organizados em menus por área de ensino, e funciona
 > sem internet.
 >
-> Esta é a edição de 2023 para computadores de 64 bits, com base no Debian 12,
-> fruto da pesquisa de mestrado do autor na Universidade Federal do Ceará (UFC).
-> Na defesa, em maio de 2023, o sistema já estava pronto e testado. A ISO original,
-> de 2 de agosto do mesmo ano, reúne os aprimoramentos feitos depois. A ISO inicia sem instalar e inclui um instalador.
-> Usuário e senha da ISO: labpam / labpam.
+> **Origem (2023).** O sistema foi concebido e desenvolvido pelo autor na pesquisa
+> de mestrado na Universidade Federal do Ceará (UFC). Na defesa, em maio de 2023,
+> já estava pronto e testado. A ISO original, de 2 de agosto do mesmo ano, reúne
+> os aprimoramentos feitos depois.
 >
-> Alterações em relação à ISO original: o sistema é de 2023 e foi reempacotado em
-> dezembro de 2026 para distribuição. O Google Chrome, cujos termos não permitem
-> distribuir cópias, foi trocado pelo Chromium. Dados de uso foram removidos, o
-> SSH passou a vir desligado, os nomes dos menus de ensino foram corrigidos e
-> itens duplicados ou desnecessários saíram para reduzir o tamanho. A lista
-> completa está no arquivo LEIA-ME e no GitHub.
+> **Reempacotamento (2026).** Esta é a edição de 2023, reempacotada para poder ser
+> distribuída de acordo com as licenças: o Google Chrome, que não pode ser
+> redistribuído, foi trocado pelo Chromium. Também foram removidos dados de uso e
+> itens desnecessários, o SSH passou a vir desligado e os nomes dos menus de
+> ensino foram corrigidos. A lista completa está no arquivo LEIA-ME e no GitHub.
 >
-> Os demais programas são de 2023 e não trazem as correções de segurança
+> **Uso.** Para computadores de 64 bits, com base no Debian 12. A ISO inicia sem
+> instalar e inclui um instalador. Usuário e senha da ISO: labpam / labpam. Exceto
+> o Chromium, os programas são de 2023 e não trazem as correções de segurança
 > posteriores.

@@ -21,13 +21,16 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 > com programas educacionais organizados em menus de Ciências, Matemática,
 > Idiomas e Programação, e funciona sem internet.
 >
-> Esta imagem serve para o Raspberry Pi 3 e o Raspberry Pi 4 e exige um cartão de
-> 16 GB, no mínimo; o recomendado é 32 GB. Usuário e senha iniciais: labpam / labpam. Troque a senha no
-> primeiro uso.
+> **Origem (2023).** O sistema foi concebido e desenvolvido pelo autor na pesquisa
+> de mestrado na Universidade Federal do Ceará (UFC). Na defesa, em maio de 2023,
+> a versão para Raspberry Pi já estava pronta e testada, mas a imagem se perdeu.
 >
-> O projeto nasceu na pesquisa de mestrado do autor na Universidade Federal do
-> Ceará (UFC), concluída em 2023. A imagem original para Raspberry Pi não foi
-> localizada; esta versão foi refeita em dezembro de 2026 sobre o Raspberry Pi
-> OS 11, com os menus e o visual da versão TV Box de 2023.
+> **Reconstrução (2026).** Esta imagem foi refeita para repor a que se perdeu. Usa
+> o Raspberry Pi OS 11, com os menus e o visual da versão TV Box de 2023. Não é
+> uma cópia da imagem original.
+>
+> **Uso.** Serve para o Raspberry Pi 3 e o Raspberry Pi 4 e exige um cartão de
+> 16 GB, no mínimo; o recomendado é 32 GB. Usuário e senha iniciais: labpam /
+> labpam. Troque a senha no primeiro uso.
 >
 > O código, a documentação e as licenças dos programas estão no GitHub.
