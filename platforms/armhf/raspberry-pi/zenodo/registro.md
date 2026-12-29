@@ -4,7 +4,8 @@ Os demais campos estão em [Publicação no Zenodo](../../../../docs/publicar-ze
 
 | Campo | Valor |
 |---|---|
-| Title | labpamOS para Raspberry Pi 3 e 4 |
+| Title | labpamOS 1.0 para Raspberry Pi 3 e 4 (edição de 2026) |
+| Version | 1.0 |
 | Keywords | tecnologias educacionais; Debian; XFCE; Raspberry Pi; laboratórios educacionais |
 
 ## Arquivos
