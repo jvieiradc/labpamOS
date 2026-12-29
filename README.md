@@ -58,7 +58,7 @@ lista de pacotes e o código de verificação.
 | Plataforma | Download |
 |---|---|
 | PC | [Zenodo, DOI 10.5281/zenodo.25767547](https://doi.org/10.5281/zenodo.25767547) |
-| Raspberry Pi 3 e 4 | Em preparação |
+| Raspberry Pi 3 e 4 | [Zenodo, DOI 10.5281/zenodo.25771195](https://doi.org/10.5281/zenodo.25771195) |
 | TV Box | Em preparação |
 
 O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md), e os códigos
@@ -100,5 +100,8 @@ licenças: veja [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 ## Como citar
 
 Use o botão "Cite this repository" do GitHub ou o arquivo
-[`CITATION.cff`](CITATION.cff). Para citar a versão para PC, use o DOI
-[10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548).
+[`CITATION.cff`](CITATION.cff). Para citar uma versão específica,
+use o DOI dela:
+
+- **PC:** [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548)
+- **Raspberry Pi:** [10.5281/zenodo.25771196](https://doi.org/10.5281/zenodo.25771196)

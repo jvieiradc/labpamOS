@@ -1,8 +1,9 @@
 # Histórico de versões
 
-## Em preparação
+## 2026
 
-### Raspberry Pi 3 e 4
+### Raspberry Pi 3 e 4 (1.0), publicada em 29/12/2026
+- Disponível no Zenodo: [10.5281/zenodo.25771196](https://doi.org/10.5281/zenodo.25771196).
 - Primeira versão refeita, com os menus e o visual da versão TV Box.
 - Base Raspberry Pi OS 11 (Bullseye), uma só imagem para os dois modelos.
 - Scripts para configurar o sistema e gerar a imagem sem dados pessoais.

@@ -58,7 +58,7 @@ Portuguese), package list and checksum.
 | Platform | Download |
 |---|---|
 | PC | [Zenodo, DOI 10.5281/zenodo.25767547](https://doi.org/10.5281/zenodo.25767547) |
-| Raspberry Pi 3 and 4 | Coming soon |
+| Raspberry Pi 3 and 4 | [Zenodo, DOI 10.5281/zenodo.25771195](https://doi.org/10.5281/zenodo.25771195) |
 | TV box | Coming soon |
 
 Installation steps are in [`docs/instalacao.md`](docs/instalacao.md) (in
@@ -100,4 +100,7 @@ licenses: see [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
 ## Citation
 
 Use GitHub's "Cite this repository" button or [`CITATION.cff`](CITATION.cff).
-To cite the PC version, use DOI [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548).
+To cite a specific version, use its DOI:
+
+- **PC:** [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548)
+- **Raspberry Pi:** [10.5281/zenodo.25771196](https://doi.org/10.5281/zenodo.25771196)

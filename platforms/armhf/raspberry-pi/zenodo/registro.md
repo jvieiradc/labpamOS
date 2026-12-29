@@ -1,5 +1,7 @@
 # Registro do Zenodo: Raspberry Pi
 
+**Publicado em 29/12/2026:** [10.5281/zenodo.25771196](https://doi.org/10.5281/zenodo.25771196)
+
 Os demais campos estão em [Publicação no Zenodo](../../../../docs/publicar-zenodo.md).
 
 | Campo | Valor |

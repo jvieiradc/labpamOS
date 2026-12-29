@@ -10,6 +10,7 @@ código.
 | Plataforma | Registro no Zenodo |
 |---|---|
 | PC (`003`) | [10.5281/zenodo.25767548](https://doi.org/10.5281/zenodo.25767548) |
+| Raspberry Pi 3 e 4 (1.0) | [10.5281/zenodo.25771196](https://doi.org/10.5281/zenodo.25771196) |
 
 | Arquivo | Arquitetura | Tamanho | SHA-256 |
 |---|---|---|---|

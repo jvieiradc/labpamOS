@@ -12,6 +12,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25767548"
     description: "labpamOS 1.0 para PC (ISO 003)"
+  - type: doi
+    value: "10.5281/zenodo.25771196"
+    description: "labpamOS 1.0 para Raspberry Pi 3 e 4"
 repository-code: "https://github.com/jvieiradc/labpamOS"
 license: MIT
 keywords:
