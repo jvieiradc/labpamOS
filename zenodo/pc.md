@@ -24,8 +24,8 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 >
 > Esta é a edição de 2023 para computadores de 64 bits, com base no Debian 12,
 > fruto da pesquisa de mestrado do autor na Universidade Federal do Ceará (UFC).
-> A dissertação foi defendida em maio de 2023, e a ISO original foi gerada em 2 de
-> agosto do mesmo ano. A ISO inicia sem instalar e inclui um instalador.
+> Na defesa, em maio de 2023, o sistema já estava pronto e testado. A ISO original,
+> de 2 de agosto do mesmo ano, reúne os aprimoramentos feitos depois. A ISO inicia sem instalar e inclui um instalador.
 > Usuário e senha da ISO: labpam / labpam.
 >
 > Alterações em relação à ISO original: o sistema é de 2023 e foi reempacotado em

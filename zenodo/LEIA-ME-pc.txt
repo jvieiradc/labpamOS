@@ -26,8 +26,9 @@ O resultado deve ser igual ao que está no arquivo SHA256SUMS.
 
 ORIGEM E ALTERAÇÕES
 O sistema é fruto da pesquisa de mestrado do autor na Universidade Federal do
-Ceará (UFC), defendida em 26 de maio de 2023. A ISO original (002) foi gerada em
-2 de agosto de 2023. Esta ISO (003) foi reempacotada em dezembro de 2026 para distribuição.
+Ceará (UFC), defendida em 26 de maio de 2023, quando já estava pronto e testado.
+A ISO original (002), de 2 de agosto de 2023, reúne os aprimoramentos feitos
+depois da defesa. Esta ISO (003) foi reempacotada em dezembro de 2026 para distribuição.
 
 Obrigatório para distribuir:
 - Google Chrome trocado pelo Chromium 156, porque os termos do Google não

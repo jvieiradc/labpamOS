@@ -29,12 +29,12 @@ Avaliações Métricas e Cultura Digital Maker (LABPAM/CDMaker).
 |---|---|
 | 2017 | Início da experiência no LACOM, que deu origem ao facedux |
 | 2021 | Início dos experimentos com computadores de placa única e publicação da [revisão sistemática](https://doi.org/10.33448/rsd-v10i7.16476) |
-| 26 de maio de 2023 | Defesa da dissertação |
-| 2 de agosto de 2023 | ISO original para PC (`002`), gerada depois da defesa |
+| 26 de maio de 2023 | Defesa da dissertação, com as versões para PC, Raspberry Pi e TV Box prontas e testadas em seus equipamentos |
+| 2 de agosto de 2023 | ISO para PC (`002`), com os aprimoramentos feitos depois da defesa |
 | Dezembro de 2026 | Versão Raspberry Pi refeita e ISO do PC reempacotada |
 
-A dissertação previa, para depois da defesa, aprimorar o sistema e
-disponibilizá-lo em um repositório oficial. Este repositório cumpre essa etapa.
+A dissertação previa, para depois da defesa, aprimorar o sistema, o que resultou
+na ISO `002`, e disponibilizá-lo em um repositório oficial. Este repositório cumpre essa etapa.
 
 Alvos de hardware:
 
@@ -44,5 +44,5 @@ Alvos de hardware:
 - **TV Box (armhf):** imagens `labpamOS-beta-*-armhf-*.gz`, para hardware
   baseado em SoC Rockchip (RK3228/RK3229, identificado pelos device trees
   presentes na imagem).
-- **Raspberry Pi (armhf):** a imagem original não foi localizada. A versão foi
+- **Raspberry Pi (armhf):** a imagem original, testada em 2023, não foi localizada. A versão foi
   refeita em dezembro de 2026, com a TV Box como referência.

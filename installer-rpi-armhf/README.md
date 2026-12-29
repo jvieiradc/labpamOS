@@ -12,7 +12,9 @@
 
 ## Origem e alterações
 
-A imagem original de 2023 para Raspberry Pi não foi localizada. Esta versão foi
+A versão original para Raspberry Pi estava pronta e testada na defesa da
+[dissertação](../docs/historico.md), em maio de 2023, mas a imagem não foi
+localizada. Esta versão foi
 **refeita em dezembro de 2026**, com os menus e o visual da
 [versão TV Box](../installer-armhf/README.md) sobre o Raspberry Pi OS oficial.
 Não é, portanto, uma cópia do sistema de 2023.
