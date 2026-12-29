@@ -42,6 +42,10 @@ sudo dpkg-reconfigure openssh-server
 
 Se não for usar o acesso remoto, desligue-o: `sudo systemctl disable --now ssh`.
 
+O administrador (`root`) vem com uma senha aleatória, que não foi guardada. Para
+administrar, use `sudo` com a senha do `labpam`. Se quiser definir uma senha para o
+`root`, rode `sudo passwd root`.
+
 ## Conferir o download
 
 - **Linux ou macOS:** deixe a imagem, o `SHA256SUMS` e o `verificar.sh` na
