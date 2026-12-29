@@ -21,9 +21,11 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 > com programas educacionais organizados em menus de Ciências, Matemática,
 > Idiomas e Programação, e funciona sem internet.
 >
-> **Origem (2023).** O sistema foi concebido e desenvolvido pelo autor na pesquisa
-> de mestrado na Universidade Federal do Ceará (UFC). Na defesa, em maio de 2023,
-> a versão para Raspberry Pi já estava pronta e testada, mas a imagem se perdeu.
+> **Origem (2017–2023).** O projeto começou com o facedux, criado pelo autor em
+> 2017 para padronizar os laboratórios de informática da Faculdade de Educação da
+> Universidade Federal do Ceará (UFC), com interface única e entrada dos alunos por
+> domínio de rede. O labpamOS deu continuidade a ele na pesquisa de mestrado do
+> autor na UFC. Na defesa, em maio de 2023, a versão para Raspberry Pi já estava pronta e testada, mas a imagem se perdeu.
 >
 > **Reconstrução (2026).** Esta imagem foi refeita para repor a que se perdeu. Usa
 > o Raspberry Pi OS 11, com os menus e o visual da versão TV Box de 2023. Não é

@@ -25,8 +25,11 @@ No Windows (PowerShell): Get-FileHash labpamOS-1.0-desktop-amd64-003.iso
 O resultado deve ser igual ao que está no arquivo SHA256SUMS.
 
 ORIGEM E ALTERAÇÕES
-O sistema é fruto da pesquisa de mestrado do autor na Universidade Federal do
-Ceará (UFC), defendida em 26 de maio de 2023, quando já estava pronto e testado.
+O projeto começou com o facedux, criado pelo autor em 2017 para padronizar os
+laboratórios de informática da Faculdade de Educação da Universidade Federal do
+Ceará (UFC). O labpamOS deu continuidade a ele na pesquisa de mestrado do autor
+na UFC, defendida em 26 de maio de 2023, quando o sistema já estava pronto e
+testado.
 A ISO original (002), de 2 de agosto de 2023, reúne os aprimoramentos feitos
 depois da defesa. Esta ISO (003) foi reempacotada em dezembro de 2026 para distribuição.
 
@@ -51,6 +54,8 @@ Os demais programas são de 2023 e não trazem as correções de segurança
 posteriores. Atualize o sistema depois de instalar.
 
 PESQUISA
+História do facedux:
+https://github.com/jvieiradc/labpamOS/blob/main/docs/facedux.md
 Dissertação: http://www.repositorio.ufc.br/handle/riufc/73461
 Revisão sistemática: https://doi.org/10.33448/rsd-v10i7.16476
 

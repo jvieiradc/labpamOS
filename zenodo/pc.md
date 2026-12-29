@@ -22,9 +22,11 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 > com programas educacionais organizados em menus por área de ensino, e funciona
 > sem internet.
 >
-> **Origem (2023).** O sistema foi concebido e desenvolvido pelo autor na pesquisa
-> de mestrado na Universidade Federal do Ceará (UFC). Na defesa, em maio de 2023,
-> já estava pronto e testado. A ISO original, de 2 de agosto do mesmo ano, reúne
+> **Origem (2017–2023).** O projeto começou com o facedux, criado pelo autor em
+> 2017 para padronizar os laboratórios de informática da Faculdade de Educação da
+> Universidade Federal do Ceará (UFC), com interface única e entrada dos alunos por
+> domínio de rede. O labpamOS deu continuidade a ele na pesquisa de mestrado do
+> autor na UFC. Na defesa, em maio de 2023, já estava pronto e testado. A ISO original, de 2 de agosto do mesmo ano, reúne
 > os aprimoramentos feitos depois.
 >
 > **Reempacotamento (2026).** Esta é a edição de 2023, reempacotada para poder ser

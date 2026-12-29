@@ -21,4 +21,9 @@
 
 ## 2018
 
-- **facedux 1.0:** projeto anterior, somente para PC, com base Ubuntu 16.04.
+- **facedux 1.0:** somente para PC, com base Ubuntu 16.04. É a ISO preservada.
+
+## 2017
+
+- **[facedux](docs/facedux.md), primeira versão:** origem do projeto, criada para
+  padronizar os laboratórios da Faculdade de Educação da UFC.

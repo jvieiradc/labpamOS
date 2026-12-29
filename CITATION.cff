@@ -45,3 +45,13 @@ references:
     issue: 7
     year: 2021
     doi: "10.33448/rsd-v10i7.16476"
+  - type: software
+    title: "facedux"
+    abstract: "Distribuição Linux criada para padronizar os laboratórios de informática da Faculdade de Educação da UFC. Origem do labpamOS."
+    version: "1.0"
+    authors:
+      - given-names: "José Vieira da"
+        family-names: "Costa Neto"
+        orcid: "https://orcid.org/0000-0002-1579-8882"
+    year: 2018
+    url: "https://github.com/jvieiradc/labpamOS/blob/main/docs/facedux.md"

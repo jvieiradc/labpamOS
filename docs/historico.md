@@ -1,18 +1,20 @@
 # Histórico do projeto
 
-## facedux (predecessor, 2018)
+## facedux (2017–2018)
 
-Nasceu de uma experiência iniciada em 2017 no Laboratório de Computação (LACOM)
-da Faculdade de Educação (FACED) da UFC, para padronizar o sistema dos
-computadores. É uma personalização do Ubuntu 16.04 com a interface XFCE, com
-programas como GCompris, Tux Paint, TuxMath, Scratch, Stellarium e
-LibreOffice. A imagem, somente para PC (amd64), foi gerada em 1º de agosto de
-2018: `facedux-1.0-desktop-amd64.iso`.
+O projeto começou em 2017, quando o autor ingressou na UFC e criou o facedux para
+padronizar os computadores dos laboratórios da Faculdade de Educação (FACED),
+começando pelo Laboratório de Computação (LACOM). Com base no Ubuntu e interface
+XFCE, ele unificou o ambiente e os usuários e permitiu a entrada dos alunos por um
+domínio Active Directory em Samba 4.
+
+A história completa, as versões e a comparação com o labpamOS estão em
+[facedux: a origem do labpamOS](facedux.md).
 
 ## labpamOS (versão atual)
 
-Evolução direta do facedux, com a mesma proposta — customizar e padronizar
-um sistema operacional para laboratórios educacionais — usando Debian como
+Evolução direta do facedux. Mantém a proposta de padronizar os laboratórios e
+amplia o foco para os programas educacionais e para outros equipamentos, com Debian como
 base e XFCE como interface gráfica. A customização estrutura menus com os
 softwares educacionais divididos por categoria (Ciências Naturais,
 Matemática, Idiomas, Pesquisas Educacionais, além das categorias padrão do
@@ -27,7 +29,8 @@ Avaliações Métricas e Cultura Digital Maker (LABPAM/CDMaker).
 
 | Data | Marco |
 |---|---|
-| 2017 | Início da experiência no LACOM, que deu origem ao facedux |
+| 2017 | Primeira versão do facedux, para padronizar os laboratórios da FACED |
+| 1º de agosto de 2018 | facedux 1.0, a ISO preservada |
 | 2021 | Início dos experimentos com computadores de placa única e publicação da [revisão sistemática](https://doi.org/10.33448/rsd-v10i7.16476) |
 | 26 de maio de 2023 | Defesa da dissertação, com as versões para PC, Raspberry Pi e TV Box prontas e testadas em seus equipamentos |
 | 2 de agosto de 2023 | ISO para PC (`002`), com os aprimoramentos feitos depois da defesa |

@@ -47,8 +47,9 @@ Scripts usados para gerar a `003` a partir da `002`, nesta ordem:
 
 As imagens ficam fora do git.
 
-## Versão anterior
+## Origem: facedux
 
-O [facedux 1.0](../docs/historico.md), de 2018, tinha como base o Ubuntu 16.04.
-É mantido só como documentação histórica, sem download. Pacotes:
+A versão para PC começou com o [facedux](../docs/facedux.md) (2017–2018), criado
+para padronizar os laboratórios da Faculdade de Educação da UFC. A ISO 1.0, de
+2018, está preservada, sem download público. Pacotes:
 [`facedux.tsv`](../docs/pacotes/facedux.tsv).
