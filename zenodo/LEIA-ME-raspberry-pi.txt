@@ -16,7 +16,17 @@ Usuário: labpam    Senha: labpam
 Troque a senha no primeiro uso: abra o terminal e digite passwd
 
 CONFERIR O DOWNLOAD
-Compare o SHA256 do arquivo com o que está no arquivo .sha256.
+No Linux ou no macOS, deixe a imagem, o SHA256SUMS e o verificar.sh na mesma
+pasta e rode: sh verificar.sh
+No Windows (PowerShell): Get-FileHash labpamOS-rpi-armhf-bullseye.img.xz
+O resultado deve ser igual ao que está no arquivo SHA256SUMS.
+
+ORIGEM E ALTERAÇÕES
+O projeto foi concluído em 2023, na pesquisa de mestrado do autor na
+Universidade Federal do Ceará (UFC). A imagem original para Raspberry Pi não foi
+localizada. Esta versão foi refeita em dezembro de 2026 sobre o Raspberry Pi
+OS 11, com os menus e o visual da versão TV Box de 2023. Redes, chaves e
+registros de uso foram removidos, e o SSH vem desligado.
 
 LICENÇAS
 A imagem reúne programas de terceiros, cada um com a sua licença, disponível

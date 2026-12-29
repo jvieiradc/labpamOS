@@ -24,7 +24,9 @@ Universidade Federal do Ceará (UFC).
 
 Alvos de hardware:
 
-- **PC (amd64):** `labpamOS-1.0-desktop-amd64-002.iso`.
+- **PC (amd64):** `labpamOS-1.0-desktop-amd64-002.iso`, de 2 de agosto de 2023.
+  Em dezembro de 2026, foi reempacotada como `003` para distribuição; veja o
+  [registro das alterações](edicao-2023-pc.md).
 - **TV Box (armhf):** imagens `labpamOS-beta-*-armhf-*.gz`, para hardware
   baseado em SoC Rockchip (RK3228/RK3229, identificado pelos device trees
   presentes na imagem).

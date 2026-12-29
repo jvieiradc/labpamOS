@@ -1,21 +1,53 @@
-# labpamOS para PC
+# labpamOS para PC (amd64)
 
-- **Hardware:** computadores de 64 bits (amd64).
-- **Base:** Debian 12.
-- **Versão atual:** 1.0 (003), em ISO inicializável com instalador. Veja a
-  [edição de 2023](../docs/edicao-2023-pc.md).
-- **Usuário e senha da ISO:** `labpam` / `labpam`. Ao instalar, você cria os seus.
-- **Pacotes:** [`docs/pacotes/pc.tsv`](../docs/pacotes/pc.tsv).
+| | |
+|---|---|
+| **Versão** | 1.0, edição de 2023 (ISO `003`) |
+| **Arquivo** | `labpamOS-1.0-desktop-amd64-003.iso` (5,4 GB) |
+| **Equipamento** | Computadores de 64 bits, com BIOS ou UEFI |
+| **Base** | Debian 12, interface XFCE 4.18 |
+| **Usuário e senha da ISO** | `labpam` / `labpam` |
+| **Situação** | Pronta; falta testar em um computador real antes de publicar |
 
-## Versão anterior: facedux 1.0
+A ISO inicia pelo pendrive sem instalar nada e inclui o instalador Calamares.
 
-- **Base:** Ubuntu 16.04, de 2018.
-- **Pacotes:** [`docs/pacotes/facedux.tsv`](../docs/pacotes/facedux.tsv).
+## Origem e alterações
 
-## Publicação
+O sistema foi montado em 2023, na pesquisa de mestrado do autor, e a ISO
+original (`002`) foi gerada em 2 de agosto daquele ano.
 
-- **labpamOS:** a ISO 003 usa o Chromium no lugar do Google Chrome, que é
-  proprietário. Será publicada depois do teste em um computador.
-- **facedux:** mantido só como documentação histórica, sem download.
+A `003` é a mesma edição, **reempacotada em dezembro de 2026 para poder ser
+distribuída**. A mudança obrigatória foi trocar o Google Chrome, cujos termos
+não permitem distribuir cópias, pelo Chromium. Também saíram dados de uso e o
+SSH passou a vir desligado. A lista completa, com o motivo de cada mudança,
+está em [Edição de 2023 para PC](../docs/edicao-2023-pc.md).
 
-Veja as [licenças](../THIRD-PARTY-LICENSES.md).
+## Instalar
+
+Siga o [passo a passo](../docs/instalacao.md#pc). Ao instalar, você cria seu
+usuário e senha. Confira antes o [código SHA256](../docs/SHA256SUMS.md).
+
+## Programas
+
+A lista completa, com versões, está em
+[`docs/pacotes/pc.tsv`](../docs/pacotes/pc.tsv). As licenças estão em
+[Licenças de terceiros](../THIRD-PARTY-LICENSES.md).
+
+## Arquivos desta pasta
+
+Scripts usados para gerar a `003` a partir da `002`, nesta ordem:
+
+| Script | Função |
+|---|---|
+| `trocar-navegador.sh` | Troca o Google Chrome pelo Chromium |
+| `remover-kernel-antigo.sh` | Remove o kernel duplicado |
+| `limpar.sh` | Remove dados de uso, desliga o SSH e corrige os menus |
+| `montar-iso.sh` | Compacta o sistema e monta a ISO |
+
+As imagens ficam fora do git.
+
+## Versão anterior
+
+O [facedux 1.0](../docs/historico.md), de 2018, tinha como base o Ubuntu 16.04.
+É mantido só como documentação histórica, sem download. Pacotes:
+[`facedux.tsv`](../docs/pacotes/facedux.tsv).

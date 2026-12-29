@@ -27,9 +27,17 @@ full lists are in [`docs/pacotes/`](docs/pacotes/).
 
 | Platform | Base | Status |
 |---|---|---|
-| Raspberry Pi 3 and 4 | Raspberry Pi OS 11 (armhf) | Release candidate, under test |
-| TV box (Rockchip RK3228/RK3229) | Debian 11 (armhf) | Ready, under review for release |
-| PC | Debian 12 (amd64) | Ready, under review for release |
+| [Raspberry Pi 3 and 4](installer-rpi-armhf/README.md) | Raspberry Pi OS 11 (armhf) | Rebuilt in 2026; still to be tested on a card |
+| [TV box](installer-armhf/README.md) (Rockchip RK3228/RK3229) | Debian 11 (armhf) | 2023 original, under review |
+| [PC](installer-amd64/README.md) | Debian 12 (amd64) | 2023 edition; still to be tested on a real computer |
+
+Each platform's README (in Portuguese) covers its version, origin, changes and
+status.
+
+**About the PC version:** the system dates from 2023, but the ISO was repackaged
+in 2026 so that it could be distributed. Google Chrome, which cannot be
+redistributed, was replaced with Chromium. All changes are listed in the
+[change record](docs/edicao-2023-pc.md) (in Portuguese).
 
 ### Earlier version: facedux
 
@@ -56,7 +64,7 @@ own during installation.
 |---|---|
 | [`installer-rpi-armhf/`](installer-rpi-armhf/) | Raspberry Pi configuration and scripts |
 | [`installer-armhf/`](installer-armhf/) | TV box notes |
-| [`installer-amd64/`](installer-amd64/) | PC notes |
+| [`installer-amd64/`](installer-amd64/) | PC notes and scripts |
 | [`labpamOS/`](labpamOS/) | Original customization material: menus, launchers and themes |
 | [`checksums/`](checksums/) | SHA256 checksums and verification script |
 | [`docs/`](docs/) | Installation, image build, architecture, history and packages |

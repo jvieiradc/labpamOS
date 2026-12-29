@@ -8,7 +8,9 @@
 - Scripts para configurar o sistema e gerar a imagem sem dados pessoais.
 
 ### PC: edição de 2023 para publicação (003)
-- Chromium no lugar do Google Chrome, dados de uso removidos e SSH desligado.
+- Sistema de 2023, reempacotado em dezembro de 2026 para distribuição.
+- Chromium no lugar do Google Chrome, que não pode ser redistribuído.
+- Dados de uso removidos, SSH desligado e nomes dos menus de ensino corrigidos.
 - ISO reduzida de 6,2 para 5,4 GB. Detalhes em
   [`docs/edicao-2023-pc.md`](docs/edicao-2023-pc.md).
 
