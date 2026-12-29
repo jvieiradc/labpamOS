@@ -14,7 +14,7 @@ Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo bot�
 | Campo | Valor |
 |---|---|
 | Resource type | Software |
-| Creator | Vieira da Costa Neto, José (UFC) |
+| Creator | da Costa Neto, José Vieira (UFC), com o ORCID |
 | License | Other (Open): a imagem reúne programas com licenças diferentes |
 | Language | Portuguese |
 | Related works | *Is supplemented by*: https://github.com/jvieiradc/labpamOS |

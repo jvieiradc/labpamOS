@@ -4,7 +4,8 @@ labpamOS para Raspberry Pi 3 e 4
 Sistema operacional para laboratórios de informática educativa.
 
 INSTALAR
-1. Use um cartão microSD de 16 GB ou mais. Tudo nele será apagado.
+1. Use um cartão microSD de 16 GB, no mínimo. O recomendado é 32 GB, para
+   sobrar espaço para arquivos. Tudo no cartão será apagado.
 2. Instale e abra o Raspberry Pi Imager:
    https://www.raspberrypi.com/software/
 3. Escolha o modelo do seu Raspberry Pi (3 ou 4).

@@ -22,7 +22,7 @@ Os demais campos estão em [Publicação no Zenodo](README.md).
 > Idiomas e Programação, e funciona sem internet.
 >
 > Esta imagem serve para o Raspberry Pi 3 e o Raspberry Pi 4 e exige um cartão de
-> 16 GB ou mais. Usuário e senha iniciais: labpam / labpam. Troque a senha no
+> 16 GB, no mínimo; o recomendado é 32 GB. Usuário e senha iniciais: labpam / labpam. Troque a senha no
 > primeiro uso.
 >
 > O projeto nasceu na pesquisa de mestrado do autor na Universidade Federal do

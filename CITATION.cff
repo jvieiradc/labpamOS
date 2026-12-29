@@ -4,8 +4,9 @@ title: "labpamOS"
 abstract: "Sistema operacional para laboratórios de informática educativa, baseado em Debian e XFCE, com programas educacionais organizados por área de ensino. Versões para PC, TV Box e Raspberry Pi."
 type: software
 authors:
-  - given-names: "José"
-    family-names: "Vieira da Costa Neto"
+  - given-names: "José Vieira"
+    name-particle: "da"
+    family-names: "Costa Neto"
     affiliation: "Universidade Federal do Ceará (UFC)"
 repository-code: "https://github.com/jvieiradc/labpamOS"
 license: MIT

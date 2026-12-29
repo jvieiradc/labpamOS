@@ -2,8 +2,13 @@
 
 ## Raspberry Pi 3 e 4
 
-**Você precisa de** um cartão microSD de 16 GB ou mais, um leitor de cartão e
-um monitor HDMI. **Gravar a imagem apaga tudo o que estiver no cartão.**
+**Você precisa de** um cartão microSD, um leitor de cartão e um monitor HDMI.
+**Gravar a imagem apaga tudo o que estiver no cartão.**
+
+| Cartão | Uso |
+|---|---|
+| 16 GB | Mínimo. O sistema ocupa cerca de 9 GB, e sobram cerca de 6 GB |
+| 32 GB ou mais | Recomendado, com mais espaço para arquivos e novos programas |
 
 Recomendamos o [Raspberry Pi Imager](https://www.raspberrypi.com/software/),
 programa gratuito para Windows, macOS e Linux. Ele abre o arquivo `.img.xz`
