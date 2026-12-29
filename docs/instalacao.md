@@ -65,7 +65,43 @@ cerca de 20 GB livres no disco. **Gravar a ISO apaga o pendrive.**
 
 ## TV Box
 
-As instruções serão publicadas junto com a imagem.
+**Você precisa de** uma TV Box com processador Rockchip RK3228 ou RK3229 e
+memória interna eMMC de 8 GB ou mais, um cartão microSD de 16 GB ou mais, teclado
+USB e monitor HDMI. **O sistema que está na TV Box será apagado.**
+
+A imagem é instalada com o [Multitool](https://github.com/paolosabatino/multitool),
+programa livre que inicia a TV Box pelo cartão. A versão pronta para RK322x está no
+[fórum do Armbian](https://forum.armbian.com/topic/34923-csc-armbian-for-rk322x-tv-box-boards/).
+
+1. Grave o Multitool no cartão microSD, com o balenaEtcher ou programa parecido.
+2. Coloque o cartão na TV Box desligada e ligue. O menu do Multitool deve aparecer.
+3. Escolha **Backup flash** para guardar uma cópia do sistema original. Isso também
+   cria a pasta `backups` no cartão.
+4. Escolha **Shutdown**, leve o cartão ao computador e copie a cópia do sistema
+   original para um lugar seguro.
+5. Copie `labpamOS-beta-armhf-004.gz` para a pasta `backups` da partição
+   `MULTITOOL`, **sem descompactar**.
+6. Volte o cartão para a TV Box, ligue e escolha **Restore flash**. Selecione a
+   memória interna e o arquivo do labpamOS.
+7. Ao terminar, escolha **Shutdown**, retire o cartão e ligue a TV Box.
+
+As TV Boxes variam muito, mesmo com o mesmo processador, e algumas podem não
+funcionar. As que usam memória NAND, em vez de eMMC, não são compatíveis com esse
+método.
+
+### Primeiro uso
+
+Usuário e senha iniciais: `labpam` / `labpam`. O acesso remoto (SSH) vem ligado, e
+as chaves são iguais em todas as cópias. No primeiro uso, abra o terminal, troque a
+senha e gere chaves novas:
+
+```bash
+passwd
+sudo rm /etc/ssh/ssh_host_*
+sudo dpkg-reconfigure openssh-server
+```
+
+Se não for usar o acesso remoto, desligue-o: `sudo systemctl disable --now ssh`.
 
 ## Conferir o arquivo baixado
 

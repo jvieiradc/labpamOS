@@ -7,7 +7,7 @@ Um registro por plataforma, cada um com seu DOI. Novas vers√µes entram pelo bot√
 |---|---|---|
 | PC | [`registro.md`](../platforms/amd64/pc/zenodo/registro.md) | [`README.md`](../platforms/amd64/pc/zenodo/README.md) |
 | Raspberry Pi | [`registro.md`](../platforms/armhf/raspberry-pi/zenodo/registro.md) | [`README.md`](../platforms/armhf/raspberry-pi/zenodo/README.md) |
-| TV Box | A preparar | A preparar |
+| TV Box | [`registro.md`](../platforms/armhf/tv-box/zenodo/registro.md) | [`README.md`](../platforms/armhf/tv-box/zenodo/README.md) |
 
 ## Campos iguais em todos os registros
 

@@ -50,7 +50,7 @@ padronizado; consulte o arquivo `copyright` de cada um.
 | PC (até a 002) e facedux | **Google Chrome** | Programa proprietário; os [termos do Google](https://policies.google.com/terms) não permitem distribuir cópias. Retirado na ISO 003 do PC |
 | facedux | Nome e logotipos do Ubuntu | A [política da Canonical](https://canonical.com/legal/intellectual-property-policy) restringe a redistribuição de versões modificadas. A imagem não será publicada |
 | PC | Firmwares e `intel-microcode` | Seção `non-free-firmware` do Debian; conferir os termos |
-| TV Box | `iozone3` | Seção `non-free` do Debian; conferir os termos ou remover |
+| TV Box | `iozone3` | Seção `non-free` do Debian; a licença permite usar e distribuir, mantido o aviso de autoria. Incluído sem alterações |
 | TV Box e Raspberry Pi | Etoys | Seção `non-free` do Debian; o arquivo de licença declara Apache-2.0, Expat e GPL-3+ |
 | Raspberry Pi | Firmwares de rede e do dispositivo | Distribuídos com o Raspberry Pi OS; conferir os termos |
 
