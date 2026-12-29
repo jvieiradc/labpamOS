@@ -7,11 +7,10 @@ Debian com a interface XFCE. Já vem em português, com os programas
 educacionais instalados e organizados em menus por área de ensino, e funciona
 sem internet.
 
-O projeto começou em 2017 com o [facedux](docs/facedux.md), criado para
-padronizar os laboratórios de informática da Faculdade de Educação (FACED) da
-Universidade Federal do Ceará (UFC). O labpamOS deu continuidade a ele na pesquisa
-de mestrado do autor, concluída na UFC em 2023. Veja a [pesquisa](#pesquisa) e o
-[histórico](docs/historico.md).
+O labpamOS foi desenvolvido na pesquisa de mestrado do autor na Universidade
+Federal do Ceará (UFC), iniciada em dezembro de 2020 e concluída em 2023, com foco
+em computadores de placa única (*single-board computers*). Veja a
+[pesquisa](#pesquisa) e o [histórico](docs/historico.md).
 
 ## O que vem instalado
 
@@ -41,17 +40,18 @@ O README de cada plataforma traz a versão, a origem e as alterações.
 redistribuído, deu lugar ao Chromium. Todas as mudanças estão no
 [registro das alterações](docs/edicao-2023-pc.md).
 
-### A origem: facedux
+### Trabalho anterior: facedux
 
-O **[facedux](docs/facedux.md)** (2017–2018) foi o ponto de partida do labpamOS.
-O autor o criou ao ingressar na UFC, para padronizar os computadores da FACED.
-Com base no Ubuntu e interface XFCE, ele trouxe um ambiente único para todos os
-computadores, usuários padronizados e a entrada de cada aluno com a própria conta,
-por um domínio Active Directory em Samba 4.
+Antes do mestrado, em 2017 e 2018, o autor criou o **[facedux](docs/facedux.md)**
+em seu trabalho como técnico de laboratório na UFC, para padronizar os
+computadores da Faculdade de Educação (FACED). Com base no Ubuntu e interface
+XFCE, ele trouxe um ambiente único para todos os computadores, usuários
+padronizados e a entrada de cada aluno com a própria conta, por um domínio Active
+Directory em Samba 4.
 
-A ISO de 2018 está preservada pelo valor histórico, sem download público. Este
-repositório mantém a [documentação](docs/facedux.md), a lista de pacotes e o
-código de verificação.
+O facedux não fazia parte da pesquisa, mas essa experiência motivou o labpamOS. A ISO de 2018 está preservada pelo valor histórico, sem
+download público. Este repositório mantém a [documentação](docs/facedux.md), a
+lista de pacotes e o código de verificação.
 
 ## Baixar e instalar
 

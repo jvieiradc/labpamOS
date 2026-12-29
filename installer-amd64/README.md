@@ -47,9 +47,10 @@ Scripts usados para gerar a `003` a partir da `002`, nesta ordem:
 
 As imagens ficam fora do git.
 
-## Origem: facedux
+## Trabalho anterior: facedux
 
-A versão para PC começou com o [facedux](../docs/facedux.md) (2017–2018), criado
-para padronizar os laboratórios da Faculdade de Educação da UFC. A ISO 1.0, de
+Antes do labpamOS, o autor criou o [facedux](../docs/facedux.md) (2017–2018), em
+seu trabalho como técnico, para padronizar os laboratórios da Faculdade de Educação
+da UFC. A ISO 1.0, de
 2018, está preservada, sem download público. Pacotes:
 [`facedux.tsv`](../docs/pacotes/facedux.tsv).

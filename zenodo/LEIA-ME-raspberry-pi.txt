@@ -29,16 +29,18 @@ No Windows (PowerShell): Get-FileHash labpamOS-rpi-armhf-bullseye.img.xz
 O resultado deve ser igual ao que está no arquivo SHA256SUMS.
 
 ORIGEM E ALTERAÇÕES
-O projeto começou com o facedux, criado pelo autor em 2017 para padronizar os
-laboratórios de informática da Faculdade de Educação da Universidade Federal do
-Ceará (UFC). O labpamOS deu continuidade a ele na pesquisa de mestrado do autor
-na UFC, concluída em 2023. A imagem original para Raspberry Pi não foi
-localizada. Esta versão foi refeita em dezembro de 2026 sobre o Raspberry Pi
+O labpamOS foi desenvolvido na pesquisa de mestrado do autor na Universidade
+Federal do Ceará (UFC), iniciada em dezembro de 2020 e concluída em 2023.
+A motivação veio de um trabalho anterior, o facedux (2017-2018), que o autor
+criou como técnico da UFC para padronizar os laboratórios de informática da
+Faculdade de Educação.
+
+A imagem original para Raspberry Pi não foi localizada. Esta versão foi refeita em dezembro de 2026 sobre o Raspberry Pi
 OS 11, com os menus e o visual da versão TV Box de 2023. Redes, chaves e
 registros de uso foram removidos, e o SSH vem desligado.
 
 PESQUISA
-História do facedux:
+Trabalho anterior (facedux):
 https://github.com/jvieiradc/labpamOS/blob/main/docs/facedux.md
 Dissertação: http://www.repositorio.ufc.br/handle/riufc/73461
 Revisão sistemática: https://doi.org/10.33448/rsd-v10i7.16476

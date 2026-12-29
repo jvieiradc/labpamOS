@@ -25,5 +25,5 @@
 
 ## 2017
 
-- **[facedux](docs/facedux.md), primeira versão:** origem do projeto, criada para
-  padronizar os laboratórios da Faculdade de Educação da UFC.
+- **[facedux](docs/facedux.md), primeira versão:** trabalho anterior ao
+  labpamOS, para padronizar os laboratórios da Faculdade de Educação da UFC.

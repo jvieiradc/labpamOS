@@ -1,21 +1,21 @@
 # Histórico do projeto
 
-## facedux (2017–2018)
+## Antes da pesquisa: facedux (2017–2018)
 
-O projeto começou em 2017, quando o autor ingressou na UFC e criou o facedux para
-padronizar os computadores dos laboratórios da Faculdade de Educação (FACED),
-começando pelo Laboratório de Computação (LACOM). Com base no Ubuntu e interface
-XFCE, ele unificou o ambiente e os usuários e permitiu a entrada dos alunos por um
-domínio Active Directory em Samba 4.
+Em 2017, ao ingressar na UFC como técnico de laboratório, o autor criou o facedux
+para padronizar os computadores da Faculdade de Educação (FACED), começando pelo
+Laboratório de Computação (LACOM). Era uma ação de trabalho, sem ligação com uma
+pesquisa acadêmica. Anos depois, essa experiência motivou o labpamOS.
 
-A história completa, as versões e a comparação com o labpamOS estão em
-[facedux: a origem do labpamOS](facedux.md).
+O que o sistema oferecia, as versões e a comparação com o labpamOS estão na
+[página do facedux](facedux.md).
 
-## labpamOS (versão atual)
+## A pesquisa: labpamOS (2020–2023)
 
-Evolução direta do facedux. Mantém a proposta de padronizar os laboratórios e
-amplia o foco para os programas educacionais e para outros equipamentos, com Debian como
-base e XFCE como interface gráfica. A customização estrutura menus com os
+O autor ingressou no mestrado em dezembro de 2020. Na pesquisa, aproveitou a
+experiência do facedux para desenvolver um sistema educacional voltado também aos
+computadores de placa única, foco da dissertação. O labpamOS usa Debian como base e
+XFCE como interface gráfica. A customização estrutura menus com os
 softwares educacionais divididos por categoria (Ciências Naturais,
 Matemática, Idiomas, Pesquisas Educacionais, além das categorias padrão do
 XFCE: Desenvolvimento, Escritório, Eletrônica, Gráficos, Multimídia, Rede,
@@ -29,8 +29,9 @@ Avaliações Métricas e Cultura Digital Maker (LABPAM/CDMaker).
 
 | Data | Marco |
 |---|---|
-| 2017 | Primeira versão do facedux, para padronizar os laboratórios da FACED |
-| 1º de agosto de 2018 | facedux 1.0, a ISO preservada |
+| 2017 | Trabalho técnico na FACED: primeira versão do facedux |
+| 1º de agosto de 2018 | Trabalho técnico na FACED: facedux 1.0, a ISO preservada |
+| Dezembro de 2020 | Ingresso no mestrado, no PPGTE |
 | 2021 | Início dos experimentos com computadores de placa única e publicação da [revisão sistemática](https://doi.org/10.33448/rsd-v10i7.16476) |
 | 26 de maio de 2023 | Defesa da dissertação, com as versões para PC, Raspberry Pi e TV Box prontas e testadas em seus equipamentos |
 | 2 de agosto de 2023 | ISO para PC (`002`), com os aprimoramentos feitos depois da defesa |

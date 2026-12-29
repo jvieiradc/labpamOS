@@ -47,7 +47,7 @@ references:
     doi: "10.33448/rsd-v10i7.16476"
   - type: software
     title: "facedux"
-    abstract: "Distribuição Linux criada para padronizar os laboratórios de informática da Faculdade de Educação da UFC. Origem do labpamOS."
+    abstract: "Distribuição Linux criada para padronizar os laboratórios de informática da Faculdade de Educação da UFC. Trabalho anterior que motivou o labpamOS."
     version: "1.0"
     authors:
       - given-names: "José Vieira da"

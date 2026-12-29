@@ -6,10 +6,9 @@ An operating system for school computer labs, based on Debian with the XFCE
 desktop. It comes in Brazilian Portuguese, with educational software installed
 and organized into menus by teaching area, and works offline.
 
-The project began in 2017 with [facedux](docs/facedux.md), created to standardize
-the computer labs of the School of Education (FACED) at the Federal University of
-Ceará (UFC), Brazil. labpamOS continued it in the author's master's research,
-completed at UFC in 2023. See the [research](#research) and the
+labpamOS was developed in the author's master's research at the Federal University
+of Ceará (UFC), Brazil, started in December 2020 and completed in 2023, with a
+focus on single-board computers. See the [research](#research) and the
 [history](docs/historico.md) (in Portuguese).
 
 ## What is included
@@ -41,17 +40,18 @@ in 2026 so that it could be distributed. Google Chrome, which cannot be
 redistributed, was replaced with Chromium. All changes are listed in the
 [change record](docs/edicao-2023-pc.md) (in Portuguese).
 
-### Where it began: facedux
+### Earlier work: facedux
 
-**[facedux](docs/facedux.md)** (2017–2018) was the starting point of labpamOS. The
-author created it on joining UFC, to standardize the FACED computers. Based on
+Before the master's program, in 2017 and 2018, the author created
+**[facedux](docs/facedux.md)** as part of their job as a laboratory technician at
+UFC, to standardize the computers of the School of Education (FACED). Based on
 Ubuntu with the XFCE desktop, it brought a single environment to every computer,
 standardized users, and individual student logins through an Active Directory
 domain running on Samba 4.
 
-The 2018 ISO is preserved for its historical value, with no public download. This
-repository keeps its [documentation](docs/facedux.md) (in Portuguese), package
-list and checksum.
+facedux was not part of the research, but that experience motivated labpamOS. The 2018 ISO is preserved for its historical value, with
+no public download. This repository keeps its [documentation](docs/facedux.md) (in
+Portuguese), package list and checksum.
 
 ## Download and install
 

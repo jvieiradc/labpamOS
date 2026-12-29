@@ -13,7 +13,7 @@
 | Raspberry Pi 3 e 4 | Raspberry Pi OS 11 (armhf) | Uma só imagem para os dois modelos |
 | TV Box | Debian 11 (armhf) | SoC Rockchip RK3228/RK3229; referência de menus e aparência |
 | PC | Debian 12 (amd64) | ISO inicializável |
-| [facedux](facedux.md) (2018) | Ubuntu 16.04 (amd64) | Origem do projeto; só documentação, sem download |
+| [facedux](facedux.md) (2018) | Ubuntu 16.04 (amd64) | Trabalho anterior; só documentação, sem download |
 
 ## Raspberry Pi
 
