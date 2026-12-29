@@ -28,9 +28,9 @@ full lists are in [`docs/pacotes/`](docs/pacotes/).
 
 | Platform | Base |
 |---|---|
-| [Raspberry Pi 3 and 4](installer-rpi-armhf/README.md) | Raspberry Pi OS 11 (armhf) |
-| [TV box](installer-armhf/README.md) (Rockchip RK3228/RK3229) | Debian 11 (armhf) |
-| [PC](installer-amd64/README.md) | Debian 12 (amd64) |
+| [Raspberry Pi 3 and 4](platforms/armhf/raspberry-pi/README.md) | Raspberry Pi OS 11 (armhf) |
+| [TV box](platforms/armhf/tv-box/README.md) (Rockchip RK3228/RK3229) | Debian 11 (armhf) |
+| [PC](platforms/amd64/pc/README.md) | Debian 12 (amd64) |
 
 Each platform's README (in Portuguese) covers its version, origin and
 changes.
@@ -68,13 +68,13 @@ own during installation.
 
 | Folder | Contents |
 |---|---|
-| [`installer-rpi-armhf/`](installer-rpi-armhf/) | Raspberry Pi configuration and scripts |
-| [`installer-armhf/`](installer-armhf/) | TV box notes |
-| [`installer-amd64/`](installer-amd64/) | PC notes and scripts |
-| [`labpamOS/`](labpamOS/) | Original customization material: menus, launchers and themes |
+| [`platforms/`](platforms/) | One folder per architecture and device, with README, scripts and Zenodo texts |
+| [`platforms/amd64/pc/`](platforms/amd64/pc/) | PC |
+| [`platforms/armhf/raspberry-pi/`](platforms/armhf/raspberry-pi/) | Raspberry Pi 3 and 4 |
+| [`platforms/armhf/tv-box/`](platforms/armhf/tv-box/) | TV box |
+| [`sources/`](sources/) | Customization sources: menus, launchers, themes and logos |
+| [`docs/`](docs/) | Installation, image build, architecture, history, packages and publishing |
 | [`checksums/`](checksums/) | SHA256 checksums and verification script |
-| [`docs/`](docs/) | Installation, image build, architecture, history and packages |
-| [`zenodo/`](zenodo/) | Texts that accompany the published images |
 
 ## License
 

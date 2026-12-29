@@ -55,7 +55,7 @@ Fora o navegador e o kernel duplicado, os pacotes e as versões são os mesmos d
 A original foi gerada com o [penguins-eggs](https://penguins-eggs.net/) 9.5.14,
 programa que transforma um sistema instalado em uma ISO com o instalador
 **Calamares**. A `003` mantém o mesmo instalador e segue a mesma montagem. Os
-scripts estão em [`installer-amd64/`](../installer-amd64/README.md).
+scripts estão em [`platforms/amd64/pc/scripts/`](../platforms/amd64/pc/scripts/).
 
 ## Testes
 

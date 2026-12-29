@@ -1,7 +1,5 @@
-# Imagens de disco — grandes demais para o git, hospedadas separadamente (ver docs/SHA256SUMS.md)
-installer-amd64/**/images/
-installer-armhf/**/images/
-installer-rpi-armhf/**/images/
+# Imagens de disco: grandes demais para o git, hospedadas no Zenodo (ver docs/SHA256SUMS.md)
+/images/
 *.iso
 *.img
 *.img.gz
@@ -16,4 +14,4 @@ installer-rpi-armhf/**/images/
 *.squashfs
 
 # Material com o brasao da UFC
-labpamOS/eduOS/
+sources/eduOS/

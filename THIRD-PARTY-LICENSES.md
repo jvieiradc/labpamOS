@@ -7,10 +7,10 @@ configuração e a documentação originais. Todo o resto mantém a própria lic
 
 | Pasta | Origem | Licença |
 |---|---|---|
-| `labpamOS/desktop-base/` | Pacote `desktop-base` do Debian, com alterações | GPL-2+; algumas partes em GPL-3+ ou CC-BY-SA-3.0 |
-| `installer-rpi-armhf/config/desktop-base/` | Papéis de parede derivados do tema homeworld do `desktop-base` | GPL-2+ |
-| `labpamOS/desktop-base/debian-logos/` | Logotipos do Debian | Regras de uso do Projeto Debian |
-| `labpamOS/*.png`, `installer-rpi-armhf/config/pixmaps/` e papéis de parede com a marca LABPAM CDMAKER | Laboratório LABPAM | Marca do laboratório; não coberta pela MIT |
+| `sources/desktop-base/` | Pacote `desktop-base` do Debian, com alterações | GPL-2+; algumas partes em GPL-3+ ou CC-BY-SA-3.0 |
+| `platforms/armhf/raspberry-pi/config/desktop-base/` | Papéis de parede derivados do tema homeworld do `desktop-base` | GPL-2+ |
+| `sources/desktop-base/debian-logos/` | Logotipos do Debian | Regras de uso do Projeto Debian |
+| `sources/*.png`, `platforms/armhf/raspberry-pi/config/pixmaps/` e papéis de parede com a marca LABPAM CDMAKER | Laboratório LABPAM | Marca do laboratório; não coberta pela MIT |
 | Atalhos `.desktop` | Programas correspondentes, com alterações | Licença de cada programa |
 
 ## Programas nas imagens

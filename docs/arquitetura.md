@@ -27,7 +27,7 @@ inicialização dela é específica do hardware Rockchip.
 - Tela em Full HD, som pelo HDMI, teclado ABNT2 e português do Brasil.
 - KAlgebra vem do Debian, com SHA256 conferido, pois não existe no repositório
   Raspbian Bullseye.
-- [`pi4-fonte-fraca.txt`](../installer-rpi-armhf/config/boot/pi4-fonte-fraca.txt)
+- [`pi4-fonte-fraca.txt`](../platforms/armhf/raspberry-pi/config/boot/pi4-fonte-fraca.txt)
   traz um ajuste opcional que reduz o consumo do Pi 4.
 
 O processo está em [`gerar-imagem.md`](gerar-imagem.md).

@@ -7,7 +7,7 @@ acontece em uma cópia; o cartão original não é alterado.
 
 1. Grave o Raspberry Pi OS Lite Bullseye armhf (a versão usada foi
    `2024-10-22-raspios-bullseye-armhf-lite`) e crie o usuário `labpam`.
-2. Copie `installer-rpi-armhf/config/` para o Raspberry Pi e, dentro dela:
+2. Copie `platforms/armhf/raspberry-pi/config/` para o Raspberry Pi e, dentro dela:
 
    ```bash
    sudo ./instalar-pacotes.sh
@@ -36,7 +36,7 @@ cartão inteiro.
 Requer `e2fsprogs`, `fuse2fs`, `mtools` e `sfdisk`. Não precisa de root.
 
 ```bash
-installer-rpi-armhf/gerar-imagem.sh trabalho labpamOS-rpi-armhf-bullseye.img
+platforms/armhf/raspberry-pi/scripts/gerar-imagem.sh trabalho labpamOS-rpi-armhf-bullseye.img
 ```
 
 O script remove redes, chaves, registros e históricos, desliga o SSH, reduz o
