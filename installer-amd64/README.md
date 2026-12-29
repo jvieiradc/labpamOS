@@ -2,8 +2,9 @@
 
 - **Hardware:** computadores de 64 bits (amd64).
 - **Base:** Debian 12.
-- **Versão atual:** 1.0 (002), em ISO inicializável.
-- **Usuário e senha iniciais:** `labpam` / `labpam`. Troque a senha no primeiro uso.
+- **Versão atual:** 1.0 (003), em ISO inicializável com instalador. Veja a
+  [edição de 2023](../docs/edicao-2023-pc.md).
+- **Usuário e senha da ISO:** `labpam` / `labpam`. Ao instalar, você cria os seus.
 - **Pacotes:** [`docs/pacotes/pc.tsv`](../docs/pacotes/pc.tsv).
 
 ## Versão anterior: facedux 1.0
@@ -13,8 +14,8 @@
 
 ## Publicação
 
-- **labpamOS:** será publicado depois da troca do Google Chrome, que é
-  proprietário, pelo Chromium.
+- **labpamOS:** a ISO 003 usa o Chromium no lugar do Google Chrome, que é
+  proprietário. Será publicada depois do teste em um computador.
 - **facedux:** mantido só como documentação histórica, sem download.
 
 Veja as [licenças](../THIRD-PARTY-LICENSES.md).

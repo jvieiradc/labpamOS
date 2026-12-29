@@ -23,9 +23,25 @@ Fonte ou cabo fracos podem causar travamentos.
 **SSH:** vem desligado. Para ligar, crie um arquivo vazio chamado `ssh` na
 partição de boot do cartão. Troque a senha antes.
 
-## TV Box e PC
+## PC
 
-As instruções serão publicadas junto com as imagens.
+**Você precisa de** um computador de 64 bits, um pendrive de 8 GB ou mais e
+cerca de 20 GB livres no disco. **Gravar a ISO apaga o pendrive.**
+
+1. Baixe a ISO e confira o código de verificação (abaixo).
+2. Grave no pendrive com o [balenaEtcher](https://etcher.balena.io/) ou o
+   [Rufus](https://rufus.ie/) (no Rufus, escolha o modo **Imagem DD**).
+3. Ligue o computador pelo pendrive e entre com `labpam` / `labpam`. Dá para
+   usar o sistema sem instalar.
+4. Para instalar, abra **Sistema de Instalação** na área de trabalho.
+5. Em **Localização**, troque Madri por uma cidade do Brasil.
+6. Em **Partições**, a opção **Apagar disco** remove tudo o que há no
+   computador. Faça uma cópia dos seus arquivos antes.
+7. Crie seu usuário e senha. O usuário `labpam` não fica no sistema instalado.
+
+## TV Box
+
+As instruções serão publicadas junto com a imagem.
 
 ## Conferir o arquivo baixado
 

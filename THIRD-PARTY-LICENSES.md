@@ -47,7 +47,7 @@ padronizado; consulte o arquivo `copyright` de cada um.
 
 | Imagem | Item | Situação |
 |---|---|---|
-| PC e facedux | **Google Chrome** | Programa proprietário; os [termos do Google](https://policies.google.com/terms) não permitem distribuir cópias. **Impede a publicação** até ser removido |
+| PC (até a 002) e facedux | **Google Chrome** | Programa proprietário; os [termos do Google](https://policies.google.com/terms) não permitem distribuir cópias. Retirado na ISO 003 do PC |
 | facedux | Nome e logotipos do Ubuntu | A [política da Canonical](https://canonical.com/legal/intellectual-property-policy) restringe a redistribuição de versões modificadas. A imagem não será publicada |
 | PC | Firmwares e `intel-microcode` | Seção `non-free-firmware` do Debian; conferir os termos |
 | TV Box | `iozone3` | Seção `non-free` do Debian; conferir os termos ou remover |

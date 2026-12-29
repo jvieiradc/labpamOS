@@ -45,8 +45,9 @@ As imagens ainda não foram publicadas. Elas ficarão no Zenodo, e os links
 estarão em [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md), com os códigos de
 verificação. O passo a passo está em [`docs/instalacao.md`](docs/instalacao.md).
 
-**Usuário e senha iniciais (Raspberry Pi e PC):** `labpam` / `labpam`. Troque a
-senha no primeiro uso.
+**Usuário e senha iniciais (Raspberry Pi e PC):** `labpam` / `labpam`. No
+Raspberry Pi, troque a senha no primeiro uso. No PC, você cria a sua ao
+instalar.
 
 ## Estrutura do repositório
 
@@ -56,6 +57,7 @@ senha no primeiro uso.
 | [`installer-armhf/`](installer-armhf/) | Informações da versão TV Box |
 | [`installer-amd64/`](installer-amd64/) | Informações da versão PC |
 | [`labpamOS/`](labpamOS/) | Material original da personalização: menus, atalhos e temas |
+| [`checksums/`](checksums/) | Códigos SHA256 das imagens e script de conferência |
 | [`docs/`](docs/) | Instalação, geração da imagem, arquitetura, histórico e pacotes |
 | [`zenodo/`](zenodo/) | Textos que acompanham as imagens publicadas |
 

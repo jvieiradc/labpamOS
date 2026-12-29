@@ -37,6 +37,21 @@ botão **New version** do mesmo registro.
 > Ceará (UFC). O código, a documentação e as licenças dos programas estão no
 > GitHub.
 
+## Registro do PC (edição de 2023)
+
+Arquivos: `labpamOS-1.0-desktop-amd64-003.iso`, `SHA256SUMS` e `verificar.sh`.
+Os campos são os mesmos, com o título **labpamOS 1.0 para PC (edição de 2023)**
+e a descrição:
+
+> O labpamOS é um sistema operacional para laboratórios de informática
+> educativa, com a interface XFCE e programas educacionais em português.
+> Esta é a edição de 2023, com base no Debian 12, preservada como registro da
+> pesquisa de mestrado do autor na Universidade Federal do Ceará (UFC).
+>
+> A ISO inicia sem instalar e inclui um instalador. Usuário e senha da ISO:
+> labpam / labpam. As mudanças em relação à ISO original e as instruções estão
+> no GitHub.
+
 ## Antes de clicar em Publish
 
 - [ ] Imagem testada em outro cartão, no Pi 3 e no Pi 4

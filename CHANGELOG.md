@@ -7,6 +7,11 @@
 - Base Raspberry Pi OS 11 (Bullseye), uma só imagem para os dois modelos.
 - Scripts para configurar o sistema e gerar a imagem sem dados pessoais.
 
+### PC: edição de 2023 para publicação (003)
+- Chromium no lugar do Google Chrome, dados de uso removidos e SSH desligado.
+- ISO reduzida de 6,2 para 5,4 GB. Detalhes em
+  [`docs/edicao-2023-pc.md`](docs/edicao-2023-pc.md).
+
 ## 2023
 
 - **PC:** `labpamOS-1.0-desktop-amd64-002.iso`, com base Debian 12.

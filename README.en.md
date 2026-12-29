@@ -46,8 +46,9 @@ links and checksums in [`docs/SHA256SUMS.md`](docs/SHA256SUMS.md).
 Installation steps are in [`docs/instalacao.md`](docs/instalacao.md) (in
 Portuguese).
 
-**Initial user and password (Raspberry Pi and PC):** `labpam` / `labpam`. Change the
-password on first use.
+**Initial user and password (Raspberry Pi and PC):** `labpam` / `labpam`.
+On the Raspberry Pi, change the password on first use. On a PC, you create your
+own during installation.
 
 ## Repository structure
 
@@ -57,6 +58,7 @@ password on first use.
 | [`installer-armhf/`](installer-armhf/) | TV box notes |
 | [`installer-amd64/`](installer-amd64/) | PC notes |
 | [`labpamOS/`](labpamOS/) | Original customization material: menus, launchers and themes |
+| [`checksums/`](checksums/) | SHA256 checksums and verification script |
 | [`docs/`](docs/) | Installation, image build, architecture, history and packages |
 | [`zenodo/`](zenodo/) | Texts that accompany the published images |
 

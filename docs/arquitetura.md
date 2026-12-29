@@ -37,6 +37,5 @@ O processo está em [`gerar-imagem.md`](gerar-imagem.md).
 - **Raspberry Pi:** testar a imagem final em outro cartão, no Pi 3 e no Pi 4.
 - **TV Box:** remover dados de uso e corrigir o nome do arquivo
   (`lambpamOS`).
-- **PC:** verificar dados pessoais e resolver a presença do Google Chrome (ver
-  [licenças](../THIRD-PARTY-LICENSES.md)).
+- **PC:** testar a ISO 003 em um computador.
 - **Depois:** atualizar a base Debian.
