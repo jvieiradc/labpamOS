@@ -5,11 +5,17 @@ Sistema operacional para laboratórios de informática educativa.
 
 INSTALAR
 1. Use um cartão microSD de 16 GB ou mais. Tudo nele será apagado.
-2. Abra o Raspberry Pi Imager, escolha "Usar imagem personalizada" e
-   selecione o arquivo .img.xz, sem descompactar.
-3. Grave sem aplicar personalizações.
-4. Ligue o monitor antes da energia. No primeiro início, o sistema ajusta o
-   cartão e reinicia sozinho.
+2. Instale e abra o Raspberry Pi Imager:
+   https://www.raspberrypi.com/software/
+3. Escolha o modelo do seu Raspberry Pi (3 ou 4).
+4. No fim da lista de sistemas, escolha "Usar arquivo personalizado" (Use
+   custom) e selecione o arquivo .img.xz, sem descompactar.
+5. Escolha o cartão. Confira o nome e o tamanho.
+6. Se aparecer a personalização, escolha "Ignorar personalização" (Skip
+   customisation).
+7. Grave e aguarde a verificação.
+8. Coloque o cartão no Raspberry Pi e ligue o monitor antes da energia. No
+   primeiro início, o sistema ajusta o cartão e reinicia sozinho.
 
 ACESSO
 Usuário: labpam    Senha: labpam

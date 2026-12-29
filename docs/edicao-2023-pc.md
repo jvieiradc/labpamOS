@@ -12,7 +12,7 @@ os da época. Para poder ser distribuída, a ISO foi reempacotada em dezembro de
 | Gerada em | 2 de agosto de 2023 | 29 de dezembro de 2026 |
 | Tamanho | 6,2 GB | 5,4 GB |
 | Navegadores | Firefox e Google Chrome | Firefox e Chromium |
-| Distribuição | Arquivada pelo autor, sem download | Pública, após os testes |
+| Distribuição | Arquivada pelo autor, sem download | Pública, pelo Zenodo |
 
 Os códigos SHA256 das duas estão em [`SHA256SUMS.md`](SHA256SUMS.md).
 

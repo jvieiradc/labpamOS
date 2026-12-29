@@ -5,14 +5,33 @@
 **Você precisa de** um cartão microSD de 16 GB ou mais, um leitor de cartão e
 um monitor HDMI. **Gravar a imagem apaga tudo o que estiver no cartão.**
 
-1. Baixe o arquivo `.img.xz` e confira o código de verificação (abaixo).
-2. No [Raspberry Pi Imager](https://www.raspberrypi.com/software/), escolha
-   **Usar imagem personalizada** e selecione o `.img.xz`, sem descompactar.
-3. Escolha o cartão e grave **sem aplicar personalizações**: a imagem já vem
-   configurada.
-4. Coloque o cartão no Raspberry Pi, ligue o monitor e só depois a energia.
-5. No primeiro início, o sistema ocupa o espaço livre do cartão e reinicia
-   sozinho.
+Recomendamos o [Raspberry Pi Imager](https://www.raspberrypi.com/software/),
+programa gratuito para Windows, macOS e Linux. Ele abre o arquivo `.img.xz`
+diretamente: **não é preciso descompactar**.
+
+### Gravar o cartão
+
+1. Baixe o arquivo `.img.xz` e confira o
+   [código de verificação](#conferir-o-arquivo-baixado).
+2. Coloque o cartão no computador e abra o Raspberry Pi Imager.
+3. Em **Dispositivo**, escolha o seu modelo (Raspberry Pi 3 ou 4) e avance.
+4. Em **Sistema operacional**, vá ao fim da lista, escolha **Usar arquivo
+   personalizado** (*Use custom*) e selecione o `.img.xz`.
+5. Em **Armazenamento**, escolha o cartão. Confira o nome e o tamanho, porque
+   tudo nele será apagado.
+6. Se o programa oferecer personalização, escolha **Ignorar personalização**
+   (*Skip customisation*). A imagem já vem configurada.
+7. Inicie a gravação (*Write*), confirme que o cartão será apagado e aguarde
+   também a verificação.
+
+Os nomes dos botões podem variar conforme a versão do programa. Estes são os da
+2.1.
+
+### Primeiro início
+
+1. Coloque o cartão no Raspberry Pi, ligue o monitor e só depois a energia.
+2. O sistema ocupa o espaço livre do cartão e reinicia sozinho. Não desligue
+   durante esse processo.
 
 Usuário e senha iniciais: `labpam` / `labpam`. Para trocar a senha, abra o
 terminal e digite `passwd`.

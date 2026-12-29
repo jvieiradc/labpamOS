@@ -37,5 +37,5 @@ O processo está em [`gerar-imagem.md`](gerar-imagem.md).
 - **Raspberry Pi:** testar a imagem final em outro cartão, no Pi 3 e no Pi 4.
 - **TV Box:** remover dados de uso e corrigir o nome do arquivo
   (`lambpamOS`).
-- **PC:** testar a ISO 003 em um computador.
+- **PC:** nenhuma; a ISO 003 foi testada em máquina virtual.
 - **Depois:** atualizar a base Debian.

@@ -28,8 +28,19 @@ Antes de gerar a imagem, foram removidos redes, chaves e registros de uso.
 
 ## Instalar
 
-Siga o [passo a passo](../docs/instalacao.md#raspberry-pi-3-e-4) e troque a
-senha no primeiro uso. Confira antes o [código SHA256](../docs/SHA256SUMS.md).
+A imagem completa do cartão foi salva em `.img` e compactada em `.xz`. Para
+gravar, use o [Raspberry Pi Imager](https://www.raspberrypi.com/software/), que
+abre o `.img.xz` sem descompactar:
+
+1. Escolha o modelo do seu Raspberry Pi.
+2. No fim da lista de sistemas, escolha **Usar arquivo personalizado** (*Use
+   custom*) e selecione o `.img.xz`.
+3. Escolha o cartão, ignore a personalização e grave.
+
+**A gravação apaga tudo o que estiver no cartão.** Confira antes o
+[código SHA256](../docs/SHA256SUMS.md) e troque a senha no primeiro uso. O
+[passo a passo completo](../docs/instalacao.md#raspberry-pi-3-e-4) detalha cada
+tela e o primeiro início.
 
 ## Programas
 

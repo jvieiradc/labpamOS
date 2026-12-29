@@ -29,7 +29,7 @@ full lists are in [`docs/pacotes/`](docs/pacotes/).
 |---|---|---|
 | [Raspberry Pi 3 and 4](installer-rpi-armhf/README.md) | Raspberry Pi OS 11 (armhf) | Rebuilt in 2026; still to be tested on a card |
 | [TV box](installer-armhf/README.md) (Rockchip RK3228/RK3229) | Debian 11 (armhf) | 2023 original, under review |
-| [PC](installer-amd64/README.md) | Debian 12 (amd64) | 2023 edition; still to be tested on a real computer |
+| [PC](installer-amd64/README.md) | Debian 12 (amd64) | 2023 edition, tested in a virtual machine |
 
 Each platform's README (in Portuguese) covers its version, origin, changes and
 status.

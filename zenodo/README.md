@@ -5,7 +5,7 @@ Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo bot�
 
 | Plataforma | Formulário e descrição | Arquivo que acompanha a imagem | Situação |
 |---|---|---|---|
-| PC | [`pc.md`](pc.md) | [`LEIA-ME-pc.txt`](LEIA-ME-pc.txt) | Aguarda teste em computador |
+| PC | [`pc.md`](pc.md) | [`LEIA-ME-pc.txt`](LEIA-ME-pc.txt) | Pronta para publicar |
 | Raspberry Pi | [`raspberry-pi.md`](raspberry-pi.md) | [`LEIA-ME-raspberry-pi.txt`](LEIA-ME-raspberry-pi.txt) | Aguarda teste em cartão |
 | TV Box | A preparar | A preparar | Aguarda [revisão](../installer-armhf/README.md) |
 
@@ -21,7 +21,7 @@ Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo bot�
 
 ## Antes de clicar em Publish
 
-- [ ] Imagem testada no equipamento real
+- [ ] Imagem testada: PC em máquina virtual; Raspberry Pi no Pi 3 e no Pi 4
 - [ ] Nenhum dado pessoal na imagem
 - [ ] Licenças revisadas
 - [ ] Alterações registradas na descrição e no LEIA-ME

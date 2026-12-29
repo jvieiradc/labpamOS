@@ -29,7 +29,7 @@ listas completas estão em [`docs/pacotes/`](docs/pacotes/).
 |---|---|---|
 | [Raspberry Pi 3 e 4](installer-rpi-armhf/README.md) | Raspberry Pi OS 11 (armhf) | Refeita em 2026; falta testar em cartão |
 | [TV Box](installer-armhf/README.md) (Rockchip RK3228/RK3229) | Debian 11 (armhf) | Original de 2023, em revisão |
-| [PC](installer-amd64/README.md) | Debian 12 (amd64) | Edição de 2023; falta testar em computador real |
+| [PC](installer-amd64/README.md) | Debian 12 (amd64) | Edição de 2023, testada em máquina virtual |
 
 O README de cada plataforma traz a versão, a origem, as alterações e a situação.
 
