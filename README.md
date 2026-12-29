@@ -31,6 +31,13 @@ listas completas estão em [`docs/pacotes/`](docs/pacotes/).
 | TV Box (Rockchip RK3228/RK3229) | Debian 11 (armhf) | Pronta, em revisão para publicação |
 | PC | Debian 12 (amd64) | Pronta, em revisão para publicação |
 
+### Versão anterior: facedux
+
+O labpamOS é a continuação do **facedux** (2018), feito para PC com base no
+Ubuntu 16.04 e a interface XFCE. Ele é preservado aqui pelo valor histórico; a
+base não recebe mais atualizações comuns, por isso não é indicado para uso
+novo. A imagem também está em revisão para publicação.
+
 ## Baixar e instalar
 
 As imagens ainda não foram publicadas. Elas ficarão no Zenodo, e os links

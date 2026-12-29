@@ -11,4 +11,7 @@
 
 - **PC:** `labpamOS-1.0-desktop-amd64-002.iso`, com base Debian 12.
 - **TV Box:** beta 1.3 (003) e beta 004, com base Debian 11.
-- **facedux 1.0:** projeto anterior, somente para PC.
+
+## 2018
+
+- **facedux 1.0:** projeto anterior, somente para PC, com base Ubuntu 16.04.

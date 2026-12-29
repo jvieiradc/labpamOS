@@ -5,5 +5,12 @@
 - **Versão atual:** 1.0 (002), em ISO inicializável.
 - **Pacotes:** [`docs/pacotes/pc.tsv`](../docs/pacotes/pc.tsv).
 
-A imagem ainda não foi publicada: ela inclui o Google Chrome, que é
-proprietário. Veja as [licenças](../THIRD-PARTY-LICENSES.md).
+## Versão anterior: facedux 1.0
+
+- **Base:** Ubuntu 16.04, de 2018.
+- **Pacotes:** [`docs/pacotes/facedux.tsv`](../docs/pacotes/facedux.tsv).
+
+## Publicação
+
+As duas imagens ainda não foram publicadas: elas incluem o Google Chrome, que
+é proprietário. Veja as [licenças](../THIRD-PARTY-LICENSES.md).

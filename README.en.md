@@ -31,6 +31,13 @@ full lists are in [`docs/pacotes/`](docs/pacotes/).
 | TV box (Rockchip RK3228/RK3229) | Debian 11 (armhf) | Ready, under review for release |
 | PC | Debian 12 (amd64) | Ready, under review for release |
 
+### Earlier version: facedux
+
+labpamOS continues **facedux** (2018), built for PCs on Ubuntu 16.04 with the
+XFCE desktop. It is preserved here for its historical value; its base no longer
+receives regular updates, so it is not recommended for new installations. The
+image is also under review for release.
+
 ## Download and install
 
 The images have not been published yet. They will be hosted on Zenodo, with

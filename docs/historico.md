@@ -1,11 +1,12 @@
 # Histórico do projeto
 
-## facedux (predecessor, concluído em 2023)
+## facedux (predecessor, 2018)
 
 Primeira tentativa de padronizar um sistema operacional para os laboratórios
-educacionais. Customização de interface sobre base Debian, com foco em
-apresentar softwares educacionais organizados por categoria. Imagem
-disponível apenas para PC (amd64): `facedux-1.0-desktop-amd64.iso`.
+educacionais. É uma personalização do Ubuntu 16.04 com a interface XFCE, com
+programas como GCompris, Tux Paint, TuxMath, Scratch, Stellarium e
+LibreOffice. A imagem, somente para PC (amd64), foi gerada em 1º de agosto de
+2018: `facedux-1.0-desktop-amd64.iso`.
 
 ## labpamOS (versão atual)
 

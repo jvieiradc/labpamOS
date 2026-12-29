@@ -13,6 +13,7 @@
 | Raspberry Pi 3 e 4 | Raspberry Pi OS 11 (armhf) | Uma só imagem para os dois modelos |
 | TV Box | Debian 11 (armhf) | SoC Rockchip RK3228/RK3229; referência de menus e aparência |
 | PC | Debian 12 (amd64) | ISO inicializável |
+| facedux (2018) | Ubuntu 16.04 (amd64) | Versão anterior, preservada como histórico |
 
 ## Raspberry Pi
 
@@ -36,6 +37,6 @@ O processo está em [`gerar-imagem.md`](gerar-imagem.md).
 - **Raspberry Pi:** testar a imagem final em outro cartão, no Pi 3 e no Pi 4.
 - **TV Box:** remover dados de uso e corrigir o nome do arquivo
   (`lambpamOS`).
-- **PC:** verificar dados pessoais e resolver a presença do Google Chrome (ver
+- **PC e facedux:** verificar dados pessoais e resolver a presença do Google Chrome (ver
   [licenças](../THIRD-PARTY-LICENSES.md)).
 - **Depois:** atualizar a base Debian.
