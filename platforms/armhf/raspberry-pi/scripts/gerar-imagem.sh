@@ -50,6 +50,10 @@ S=$(( ( $(dumpe2fs -h raiz-final.img 2>/dev/null | awk '/^Block count/{print $3}
 
 echo "ETAPA montagem"; rm -f "$NOME"; truncate -s $(( (532480+S)*512 )) "$NOME"
 printf 'label: dos\nlabel-id: 0x%s\nunit: sectors\nstart=8192,size=524288,type=c\nstart=532480,size=%s,type=83\n' $ID $S | sfdisk -q "$NOME"
+# Codigo de boot padrao do MBR. O Pi nao o usa, mas sem ele o parted do 1o boot troca o
+# identificador do disco, e a ampliacao da particao e as chaves do SSH falham.
+echo '+rgAEI7QvACwuAAAjtiOwPu+AHy/AAa5AALzpOohBgAAvr4HOAR1C4PGEIH+/gd18+sWtAKwAbsAfLKAinQBi0wCzRPqAHwAAOv+' | base64 -d | dd of="$NOME" conv=notrunc status=none
+[ "$(sfdisk --disk-id "$NOME")" = "0x$ID" ]
 dd if=boot-limpo.img of="$NOME" bs=1M seek=4 conv=notrunc status=none
 dd if=raiz-final.img of="$NOME" bs=1M seek=260 conv=notrunc,sparse status=none
 sfdisk -l "$NOME" | tail -3; ls -lsh "$NOME"; echo CONCLUIDO

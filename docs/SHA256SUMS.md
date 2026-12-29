@@ -14,9 +14,9 @@ código. Os links entram aqui após a publicação.
 | `labpamOS-1.0-desktop-amd64-002.iso` | amd64 (PC, original; sem download público) | 6,2 GB | `4b2d901df28d2794c114f178f3d6cc7b50f1664ec956b3599449e489436eec98` |
 | `labpamOS-beta-1.3-armhf-003.gz` | armhf (TV Box, versão anterior) | 3,0 GB comprimido / ~7,7 GB descomprimido | `2b1a6fa3ab158fc223ee3260ac7feddbef246a94fa230ad70f3381c295dfe79d` |
 | `lambpamOS-beta-armhf-004.gz` | armhf (TV Box, versão atual) | 3,0 GB comprimido / ~7,6 GB descomprimido | `5a6263392c4d857bca611b86d968112a814618156cce7a1eec73a7edc765e63a` |
-| `labpamOS-rpi-armhf-bullseye.img.xz` | armhf (Raspberry Pi 3/4) | 2,4 GB comprimido / 9,1 GB descomprimido | `394d3d24992ed496aca8f8c1a528a1fd114bd1e1d985ff2c96ce9121ada898bb` |
+| `labpamOS-rpi-armhf-bullseye.img.xz` | armhf (Raspberry Pi 3/4) | 2,4 GB comprimido / 9,1 GB descomprimido | `f13d23422ee3d9284260919ccb10dabf576e6302efe4b269b642d15fc41551af` |
 
-SHA-256 da imagem do Raspberry Pi descomprimida: `355d6e11d21ccc78b61c858261d981228a7253ae72a0fcefc3c3c9696b995a90`
+SHA-256 da imagem do Raspberry Pi descomprimida: `28f48a2db0017555d3e9d0aa4e6ba8bc3a1034bd667caa2f67b6df214d278e24`
 
 > Nota: o nome do arquivo `lambpamOS-beta-armhf-004.gz` tem um typo
 > ("lambpamOS"). Será corrigido na publicação.

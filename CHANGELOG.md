@@ -6,6 +6,8 @@
 - Primeira versão refeita, com os menus e o visual da versão TV Box.
 - Base Raspberry Pi OS 11 (Bullseye), uma só imagem para os dois modelos.
 - Scripts para configurar o sistema e gerar a imagem sem dados pessoais.
+- Corrigida a primeira inicialização, que não ampliava o sistema para ocupar o
+  cartão nem criava as chaves do SSH.
 
 ### PC: edição de 2023 para publicação (003)
 - Sistema de 2023, reempacotado em dezembro de 2026 para distribuição.
