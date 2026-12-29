@@ -8,7 +8,8 @@ educacionais instalados e organizados em menus por área de ensino, e funciona
 sem internet.
 
 O projeto nasceu na pesquisa de mestrado do autor na Universidade Federal do
-Ceará (UFC), concluída em 2023. Veja o [histórico](docs/historico.md).
+Ceará (UFC), concluída em 2023. Veja a [pesquisa](#pesquisa) e o
+[histórico](docs/historico.md).
 
 ## O que vem instalado
 
@@ -73,6 +74,17 @@ instalar.
 Os scripts, a configuração e a documentação originais usam a licença
 [MIT](LICENSE). Temas, logotipos e programas de terceiros mantêm as próprias
 licenças: veja [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+
+## Pesquisa
+
+- **Dissertação:** COSTA NETO, José Vieira da. **Single-board computers e tecnologias open source
+  na perspectiva educacional**. 2023. 130 f. Dissertação (Mestrado em Tecnologia
+  Educacional) – Universidade Federal do Ceará, Fortaleza, 2023. Disponível em:
+  <http://www.repositorio.ufc.br/handle/riufc/73461>.
+- **Revisão sistemática:** COSTA NETO, José Vieira da; BARROS FILHO, Edgar Marçal de; SANTANA, José
+  Rogério. Single-Board Computers na Educação: uma revisão sistemática da
+  literatura. **Research, Society and Development**, v. 10, n. 7, e12410716476,
+  2021. DOI: <https://doi.org/10.33448/rsd-v10i7.16476>.
 
 ## Como citar
 

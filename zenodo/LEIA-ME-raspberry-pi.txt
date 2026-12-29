@@ -35,6 +35,10 @@ localizada. Esta versão foi refeita em dezembro de 2026 sobre o Raspberry Pi
 OS 11, com os menus e o visual da versão TV Box de 2023. Redes, chaves e
 registros de uso foram removidos, e o SSH vem desligado.
 
+PESQUISA
+Dissertação: http://www.repositorio.ufc.br/handle/riufc/73461
+Revisão sistemática: https://doi.org/10.33448/rsd-v10i7.16476
+
 LICENÇAS
 A imagem reúne programas de terceiros, cada um com a sua licença, disponível
 no sistema em /usr/share/doc/<pacote>/copyright.

@@ -1,7 +1,8 @@
 # Edição de 2023 para PC: registro das alterações
 
-Esta edição preserva o labpamOS para PC como foi concluído em 2023, na pesquisa
-de mestrado do autor. A base, os programas educacionais, os menus e o visual são
+Esta edição preserva o labpamOS para PC de 2023, fruto da
+[pesquisa de mestrado](historico.md) do autor. A dissertação foi defendida em 26
+de maio, e a ISO original foi gerada depois, em 2 de agosto. A base, os programas educacionais, os menus e o visual são
 os da época. Para poder ser distribuída, a ISO foi reempacotada em dezembro de
 2026, com as alterações listadas aqui.
 

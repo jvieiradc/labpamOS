@@ -14,10 +14,12 @@ Um registro por plataforma, cada um com seu DOI. Novas versões entram pelo bot�
 | Campo | Valor |
 |---|---|
 | Resource type | Software |
-| Creator | da Costa Neto, José Vieira (UFC), com o ORCID |
+| Creator | Family name: Costa Neto; Given names: José Vieira da; Affiliation: Universidade Federal do Ceará; ORCID: 0000-0002-1579-8882 |
 | License | Other (Open): a imagem reúne programas com licenças diferentes |
 | Language | Portuguese |
-| Related works | *Is supplemented by*: https://github.com/jvieiradc/labpamOS |
+| Related works | *Is supplemented by*: https://github.com/jvieiradc/labpamOS (URL) |
+| Related works | *Is documented by*: http://www.repositorio.ufc.br/handle/riufc/73461 (URL, dissertação) |
+| Related works | *References*: 10.33448/rsd-v10i7.16476 (DOI, revisão sistemática) |
 
 ## Antes de clicar em Publish
 

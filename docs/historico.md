@@ -2,8 +2,9 @@
 
 ## facedux (predecessor, 2018)
 
-Primeira tentativa de padronizar um sistema operacional para os laboratórios
-educacionais. É uma personalização do Ubuntu 16.04 com a interface XFCE, com
+Nasceu de uma experiência iniciada em 2017 no Laboratório de Computação (LACOM)
+da Faculdade de Educação (FACED) da UFC, para padronizar o sistema dos
+computadores. É uma personalização do Ubuntu 16.04 com a interface XFCE, com
 programas como GCompris, Tux Paint, TuxMath, Scratch, Stellarium e
 LibreOffice. A imagem, somente para PC (amd64), foi gerada em 1º de agosto de
 2018: `facedux-1.0-desktop-amd64.iso`.
@@ -18,9 +19,22 @@ Matemática, Idiomas, Pesquisas Educacionais, além das categorias padrão do
 XFCE: Desenvolvimento, Escritório, Eletrônica, Gráficos, Multimídia, Rede,
 Jogos, Sistema, etc.).
 
-O projeto foi concluído em 2023 como parte da dissertação de mestrado do
-autor, no Programa de Pós-Graduação em Tecnologias Educacionais (PPGTE) da
-Universidade Federal do Ceará (UFC).
+O labpamOS é o produto educacional da
+[dissertação de mestrado](http://www.repositorio.ufc.br/handle/riufc/73461) do
+autor, no Programa de Pós-Graduação em Tecnologia Educacional (PPGTE) da
+Universidade Federal do Ceará (UFC). O nome vem do Laboratório de Pesquisas e
+Avaliações Métricas e Cultura Digital Maker (LABPAM/CDMaker).
+
+| Data | Marco |
+|---|---|
+| 2017 | Início da experiência no LACOM, que deu origem ao facedux |
+| 2021 | Início dos experimentos com computadores de placa única e publicação da [revisão sistemática](https://doi.org/10.33448/rsd-v10i7.16476) |
+| 26 de maio de 2023 | Defesa da dissertação |
+| 2 de agosto de 2023 | ISO original para PC (`002`), gerada depois da defesa |
+| Dezembro de 2026 | Versão Raspberry Pi refeita e ISO do PC reempacotada |
+
+A dissertação previa, para depois da defesa, aprimorar o sistema e
+disponibilizá-lo em um repositório oficial. Este repositório cumpre essa etapa.
 
 Alvos de hardware:
 

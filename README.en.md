@@ -8,7 +8,7 @@ and organized into menus by teaching area, and works offline.
 
 The project grew out of the author's master's research at the Federal
 University of Ceará (UFC), Brazil, completed in 2023. See the
-[history](docs/historico.md) (in Portuguese).
+[research](#research) and the [history](docs/historico.md) (in Portuguese).
 
 ## What is included
 
@@ -75,6 +75,17 @@ own during installation.
 Original scripts, configuration and documentation are under the
 [MIT](LICENSE) license. Third-party themes, logos and programs keep their own
 licenses: see [`THIRD-PARTY-LICENSES.md`](THIRD-PARTY-LICENSES.md).
+
+## Research
+
+- **Dissertation (in Portuguese):** COSTA NETO, José Vieira da. **Single-board computers e tecnologias open source
+  na perspectiva educacional**. 2023. 130 f. Dissertação (Mestrado em Tecnologia
+  Educacional) – Universidade Federal do Ceará, Fortaleza, 2023. Available at:
+  <http://www.repositorio.ufc.br/handle/riufc/73461>.
+- **Systematic literature review:** COSTA NETO, José Vieira da; BARROS FILHO, Edgar Marçal de; SANTANA, José
+  Rogério. Single-Board Computers na Educação: uma revisão sistemática da
+  literatura. **Research, Society and Development**, v. 10, n. 7, e12410716476,
+  2021. DOI: <https://doi.org/10.33448/rsd-v10i7.16476>.
 
 ## Citation
 

@@ -25,9 +25,9 @@ No Windows (PowerShell): Get-FileHash labpamOS-1.0-desktop-amd64-003.iso
 O resultado deve ser igual ao que está no arquivo SHA256SUMS.
 
 ORIGEM E ALTERAÇÕES
-O sistema foi concluído em 2023, na pesquisa de mestrado do autor na
-Universidade Federal do Ceará (UFC). A ISO original (002) é de 2 de agosto de
-2023. Esta ISO (003) foi reempacotada em dezembro de 2026 para distribuição.
+O sistema é fruto da pesquisa de mestrado do autor na Universidade Federal do
+Ceará (UFC), defendida em 26 de maio de 2023. A ISO original (002) foi gerada em
+2 de agosto de 2023. Esta ISO (003) foi reempacotada em dezembro de 2026 para distribuição.
 
 Obrigatório para distribuir:
 - Google Chrome trocado pelo Chromium 156, porque os termos do Google não
@@ -48,6 +48,10 @@ Correções e redução de tamanho:
 
 Os demais programas são de 2023 e não trazem as correções de segurança
 posteriores. Atualize o sistema depois de instalar.
+
+PESQUISA
+Dissertação: http://www.repositorio.ufc.br/handle/riufc/73461
+Revisão sistemática: https://doi.org/10.33448/rsd-v10i7.16476
 
 LICENÇAS
 A ISO reúne programas de terceiros, cada um com a sua licença, disponível no

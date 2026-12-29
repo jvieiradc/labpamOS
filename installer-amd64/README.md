@@ -13,8 +13,9 @@ A ISO inicia pelo pendrive sem instalar nada e inclui o instalador Calamares.
 
 ## Origem e alterações
 
-O sistema foi montado em 2023, na pesquisa de mestrado do autor, e a ISO
-original (`002`) foi gerada em 2 de agosto daquele ano.
+O sistema é fruto da [pesquisa de mestrado](../docs/historico.md) do autor,
+defendida em 26 de maio de 2023. A ISO original (`002`) foi gerada depois, em 2
+de agosto do mesmo ano.
 
 A `003` é a mesma edição, **reempacotada em dezembro de 2026 para poder ser
 distribuída**. A mudança obrigatória foi trocar o Google Chrome, cujos termos
